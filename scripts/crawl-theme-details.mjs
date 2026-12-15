@@ -186,35 +186,45 @@ async function loadThemeRadars() {
 }
 
 /**
- * Decide this preset's own launch date, preferring exact sources. Left null
- * when only the parent theme's date is known, so consumers can tell the
- * difference rather than showing a theme date as a preset date.
+ * Decide when this preset went live in the store. Left null when only the
+ * parent theme's date is known, so consumers can tell the difference rather
+ * than showing a theme date as a preset date.
+ *
+ * The day ThemeRadars first saw a preset is the day it was listed, to within a
+ * day. The release date (the default preset's v1.0.0, or a release note) can
+ * be weeks earlier: Pops released 1.0.0 on 2026-11-19 but was listed on
+ * 2026-12-07, and the store's launch boost runs from the listing. So the
+ * listing date wins whenever ThemeRadars was already tracking when the preset
+ * was released. Before that, its date is the import day or a handle change,
+ * and the release date stays.
  */
 export function resolvePresetLaunch({ card, base, history, radar, floorDate }) {
   const isDefault = base.presetHandle != null && base.presetHandle === card.handle;
 
-  if (isDefault && base.themeLaunchedAt) {
-    return { presetLaunchedAt: base.themeLaunchedAt, presetLaunchedAtSource: 'default-preset' };
-  }
-
-  const announced = findPresetAnnouncement(history?.releases, base.presetHandle, card.name);
-  // An announcement predating the theme itself would be a mismatched name.
-  if (announced?.date && (!base.themeLaunchedAt || announced.date >= base.themeLaunchedAt)) {
-    return {
-      presetLaunchedAt: announced.date,
-      presetLaunchedAtSource: 'release-note',
-      presetLaunchedAtVersion: announced.version,
-    };
-  }
-
-  // ThemeRadars first saw the preset on this date. Only usable when it is after
-  // they began tracking, otherwise it is just the tracking start date.
+  // Only usable after the floor: on or before it, it is ThemeRadars' import day.
   const firstSeen = radar?.createdAt?.slice(0, 10);
-  if (firstSeen && floorDate && firstSeen > floorDate) {
-    return { presetLaunchedAt: firstSeen, presetLaunchedAtSource: 'themeradars-first-seen' };
+  const listed =
+    firstSeen && floorDate && firstSeen > floorDate
+      ? { presetLaunchedAt: firstSeen, presetLaunchedAtSource: 'themeradars-first-seen' }
+      : null;
+
+  let released = null;
+  if (isDefault && base.themeLaunchedAt) {
+    released = { presetLaunchedAt: base.themeLaunchedAt, presetLaunchedAtSource: 'default-preset' };
+  } else {
+    const announced = findPresetAnnouncement(history?.releases, base.presetHandle, card.name);
+    // An announcement predating the theme itself would be a mismatched name.
+    if (announced?.date && (!base.themeLaunchedAt || announced.date >= base.themeLaunchedAt)) {
+      released = {
+        presetLaunchedAt: announced.date,
+        presetLaunchedAtSource: 'release-note',
+        presetLaunchedAtVersion: announced.version,
+      };
+    }
   }
 
-  return { presetLaunchedAt: null, presetLaunchedAtSource: null };
+  if (listed && (!released || released.presetLaunchedAt > floorDate)) return listed;
+  return released ?? { presetLaunchedAt: null, presetLaunchedAtSource: null };
 }
 
 async function main() {

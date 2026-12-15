@@ -69,7 +69,7 @@ collected):
 }
 ```
 
-A non-default preset with a known launch date carries the preset's own date instead:
+A preset listed after ThemeRadars began tracking carries the day it went live in the store instead:
 
 ```jsonc
 {
@@ -77,9 +77,8 @@ A non-default preset with a known launch date carries the preset's own date inst
   "handle": "prestige",
   "presetHandle": "strass",
   "themeLaunchedAt": "2018-06-01",
-  "presetLaunchedAt": "2026-03-06",
-  "presetLaunchedAtSource": "release-note",
-  "presetLaunchedAtVersion": "11.0.0"
+  "presetLaunchedAt": "2026-03-10",
+  "presetLaunchedAtSource": "themeradars-first-seen"
 }
 ```
 
@@ -123,25 +122,38 @@ and "Bijou" a preset of `allure`. Two separate fields keep this honest:
 
 - **`themeLaunchedAt`** — the parent theme's launch, from the oldest entry in its version history.
   Always populated. Shared by every preset of that theme.
-- **`presetLaunchedAt`** — when *this preset* launched. **Null unless genuinely known**, so a consumer
-  can tell the difference rather than showing a theme's date as a preset's.
+- **`presetLaunchedAt`** — when *this preset* went live in the store. **Null unless genuinely known**,
+  so a consumer can tell the difference rather than showing a theme's date as a preset's.
 
-`presetLaunchedAtSource` says where the date came from, in the order they are preferred:
+`presetLaunchedAtSource` says where the date came from:
 
 | Source | Meaning | Accuracy |
 | --- | --- | --- |
-| `default-preset` | The preset the theme launched with, so its date *is* the theme's | Exact |
-| `release-note` | The developer announced it ("…introduce Strass, a new preset…") | Exact, with `presetLaunchedAtVersion` |
-| `themeradars-first-seen` | ThemeRadars first observed the preset on this date | Within a few days |
+| `themeradars-first-seen` | ThemeRadars first saw the preset in the store on this date | Within a day of the listing |
+| `default-preset` | Released before tracking began; the preset the theme launched with, so its date *is* the theme's first release | The release date |
+| `release-note` | Released before tracking began; the developer announced it ("…introduce Strass, a new preset…") | The release date, with `presetLaunchedAtVersion` |
 | `null` | Predates every available source | Unknown |
+
+The listing date wins whenever ThemeRadars was already tracking when the preset was released
+(`resolvePresetLaunch` in `scripts/crawl-theme-details.mjs`). A release date can be weeks before the
+listing while Shopify reviews the theme: Pops released `1.0.0` on 2026-11-19 but was listed on
+2026-12-07, and the store's launch boost runs from the listing. Of 37 themes listed between August
+and December 2026, 7 waited 10–29 days. The listing date also overrides release-note matches on
+common words: "Kick" matched a 2026-10-19 note, but the preset was listed in January.
+
+For a preset released before tracking began, ThemeRadars' date is only its import day, so the
+release date stays: Prestige keeps 2018-06-01 rather than 2025-07-18.
 
 ### Why ThemeRadars dates have a floor
 
-`createdAt` from the API is **when ThemeRadars first saw a preset, not when it launched**. They
-imported the whole store on **2025-07-18** — 309 of the first 403 cached entries carry that exact
-date — so anything on or before it means only "existed by then". Prestige's own preset reports
-2025-07-18 against a real launch of 2018-06-01, while Strass reports 2026-03-10 against a real
-2026-03-06. Only dates strictly after the import day are used, and `scripts/sync-themeradars.mjs`
+`createdAt` from the API is **when ThemeRadars first saw a preset**. Since tracking began, that is
+the day the preset was listed, to within a day: of 207 presets that first appeared in our hourly
+rankings between August and December 2026, 205 had a `createdAt` within a day of that hour (median
+9 hours later). The other two, Majestic and Pocket, shared their names with presets that were already
+listed, and ThemeRadars' handle-keyed date was the right one. They imported the whole store on
+**2025-07-18** — 309 of the first 403 cached entries carry that exact date — so anything on or before
+it means only "existed by then". Prestige's own preset reports 2025-07-18 against a real launch of
+2018-06-01. Only dates strictly after the import day are used, and `scripts/sync-themeradars.mjs`
 derives that floor from the biggest single-day spike rather than hardcoding it.
 
 Release notes are the only source reaching back before the import, covering roughly a third of
