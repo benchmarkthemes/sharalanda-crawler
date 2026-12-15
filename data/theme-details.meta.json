@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-15T04:06:47.267Z",
+  "crawledAt": "2026-12-15T09:59:51.242Z",
   "themeCount": 1410,
   "failureCount": 0,
   "failures": [],
@@ -8,10 +8,10 @@
   "withThemeLaunchDate": 1410,
   "withPresetLaunchDate": 946,
   "presetLaunchDateBySource": {
-    "default-preset": 363,
+    "themeradars-first-seen": 606,
+    "default-preset": 261,
     "unknown": 464,
-    "release-note": 252,
-    "themeradars-first-seen": 331
+    "release-note": 79
   },
   "withThemeRadars": 1384,
   "distinctThemes": 364,
