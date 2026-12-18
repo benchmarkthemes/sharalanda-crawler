@@ -1,19 +1,19 @@
 {
-  "crawledAt": "2026-12-17T04:00:37.833Z",
-  "themeCount": 1416,
+  "crawledAt": "2026-12-18T04:00:38.673Z",
+  "themeCount": 1415,
   "failureCount": 0,
   "failures": [],
-  "withStrapline": 1416,
-  "withThreeUsps": 1388,
-  "withThemeLaunchDate": 1416,
-  "withPresetLaunchDate": 952,
+  "withStrapline": 1415,
+  "withThreeUsps": 1387,
+  "withThemeLaunchDate": 1415,
+  "withPresetLaunchDate": 951,
   "presetLaunchDateBySource": {
-    "themeradars-first-seen": 612,
+    "themeradars-first-seen": 611,
     "default-preset": 261,
     "unknown": 464,
     "release-note": 79
   },
-  "withThemeRadars": 1390,
+  "withThemeRadars": 1389,
   "distinctThemes": 365,
   "historyRequests": 365,
   "historyFailureCount": 0
