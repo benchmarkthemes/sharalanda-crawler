@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T03:33:28.712Z",
+  "syncedAt": "2026-12-31T03:33:13.579Z",
   "floorDate": "2025-07-18",
   "floorNote": "ThemeRadars createdAt is when they first saw a preset, not when it launched. Entries dated floorDate existed before tracking began, so their date is a lower bound only.",
   "presetCount": 1436,
@@ -20,15 +20,15 @@
         "jewelry-and-accessories"
       ],
       "rating": null,
-      "currentRank": 760,
+      "currentRank": 812,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-30T00:47:23.507Z",
-      "updatedAt": "2026-12-30T02:36:10.918Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:48.812Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "tide-tide": {
       "id": "tide-tide",
@@ -43,15 +43,15 @@
         "sports"
       ],
       "rating": null,
-      "currentRank": 1359,
+      "currentRank": 1112,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-30T00:47:21.687Z",
-      "updatedAt": "2026-12-30T02:51:38.522Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:41.493Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "fuse-fuse": {
       "id": "fuse-fuse",
@@ -66,15 +66,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 1280,
+      "currentRank": 1234,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-29T00:46:07.414Z",
-      "updatedAt": "2026-12-30T02:04:24.832Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:35.298Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sky-sky": {
       "id": "sky-sky",
@@ -96,8 +96,8 @@
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-09-26T00:46:34.357Z",
-      "updatedAt": "2026-12-30T02:04:04.963Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.589Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "radian-radian": {
       "id": "radian-radian",
@@ -119,8 +119,8 @@
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-09-17T00:45:34.024Z",
-      "updatedAt": "2026-12-30T02:03:46.877Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.350Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stylist-stylist": {
       "id": "stylist-stylist",
@@ -135,15 +135,15 @@
         "services"
       ],
       "rating": null,
-      "currentRank": 790,
+      "currentRank": 791,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-15T00:45:13.035Z",
-      "updatedAt": "2026-12-30T02:44:13.187Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:47:09.245Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "arctos-arctos": {
       "id": "arctos-arctos",
@@ -158,15 +158,15 @@
         "clothing"
       ],
       "rating": "86%",
-      "currentRank": 334,
+      "currentRank": 326,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2026-09-12T00:45:11.172Z",
-      "updatedAt": "2026-12-30T02:03:50.069Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.013Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "egoiste-egoiste": {
       "id": "egoiste-egoiste",
@@ -181,15 +181,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 796,
+      "currentRank": 798,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-09-08T00:45:53.070Z",
-      "updatedAt": "2026-12-30T02:04:09.060Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.775Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "majestic-majestic": {
       "id": "majestic-majestic",
@@ -204,15 +204,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 249,
+      "currentRank": 244,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-09-05T00:43:32.628Z",
-      "updatedAt": "2026-12-30T02:28:23.773Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:36.673Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "helix-helix": {
       "id": "helix-helix",
@@ -227,15 +227,15 @@
         "shoes"
       ],
       "rating": "100%",
-      "currentRank": 726,
+      "currentRank": 729,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2026-09-03T00:44:00.678Z",
-      "updatedAt": "2026-12-30T02:46:44.854Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:44.898Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "ormonte-ormonte": {
       "id": "ormonte-ormonte",
@@ -250,15 +250,15 @@
         "food-and-drink"
       ],
       "rating": null,
-      "currentRank": 802,
+      "currentRank": 805,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-02T00:41:07.694Z",
-      "updatedAt": "2026-12-30T02:18:07.126Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:55.292Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "analog-analog": {
       "id": "analog-analog",
@@ -273,15 +273,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 799,
+      "currentRank": 801,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-09-01T00:45:07.960Z",
-      "updatedAt": "2026-12-30T02:04:09.262Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.972Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "soft-soft": {
       "id": "soft-soft",
@@ -296,15 +296,15 @@
         "toys"
       ],
       "rating": "100%",
-      "currentRank": 1056,
+      "currentRank": 1086,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-08-19T00:43:45.889Z",
-      "updatedAt": "2026-12-30T02:53:27.862Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:33.649Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "awaken-awaken": {
       "id": "awaken-awaken",
@@ -319,15 +319,15 @@
         "beauty"
       ],
       "rating": "80%",
-      "currentRank": 767,
+      "currentRank": 763,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-08-18T00:40:08.153Z",
-      "updatedAt": "2026-12-30T01:47:32.875Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:18.123Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "bricks-bricks": {
       "id": "bricks-bricks",
@@ -342,15 +342,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 736,
+      "currentRank": 734,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-08-12T00:44:00.385Z",
-      "updatedAt": "2026-12-30T02:04:02.806Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:17.489Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "triumph-triumph": {
       "id": "triumph-triumph",
@@ -365,15 +365,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 339,
+      "currentRank": 333,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-07-31T00:42:27.121Z",
-      "updatedAt": "2026-12-30T02:51:29.243Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:33.456Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "purevea-purevea": {
       "id": "purevea-purevea",
@@ -388,15 +388,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 263,
+      "currentRank": 260,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-07-30T00:41:58.370Z",
-      "updatedAt": "2026-12-30T01:47:20.911Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:09.847Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stack-stack": {
       "id": "stack-stack",
@@ -411,15 +411,15 @@
         "sports"
       ],
       "rating": null,
-      "currentRank": 794,
+      "currentRank": 797,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-07-22T00:41:10.781Z",
-      "updatedAt": "2026-12-30T02:51:33.607Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:38.408Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "fit-check-fit-check": {
       "id": "fit-check-fit-check",
@@ -434,15 +434,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 750,
+      "currentRank": 754,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-07-15T00:39:28.728Z",
-      "updatedAt": "2026-12-30T02:04:05.217Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:19.058Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "kinderly-kinderly": {
       "id": "kinderly-kinderly",
@@ -457,15 +457,15 @@
         "kids"
       ],
       "rating": "100%",
-      "currentRank": 1050,
+      "currentRank": 1345,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-07-14T00:41:44.891Z",
-      "updatedAt": "2026-12-30T02:38:58.658Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:40.294Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "snazzy-snazzy": {
       "id": "snazzy-snazzy",
@@ -480,15 +480,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 739,
+      "currentRank": 742,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2026-07-08T00:42:50.364Z",
-      "updatedAt": "2026-12-30T02:04:03.846Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:17.961Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "strada-strada": {
       "id": "strada-strada",
@@ -503,15 +503,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 763,
+      "currentRank": 815,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-06-30T00:40:22.379Z",
-      "updatedAt": "2026-12-30T02:04:06.082Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:21.807Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "impression-impression": {
       "id": "impression-impression",
@@ -526,15 +526,15 @@
         "art"
       ],
       "rating": "100%",
-      "currentRank": 343,
+      "currentRank": 342,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2026-06-17T00:38:36.854Z",
-      "updatedAt": "2026-12-30T01:32:22.209Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:36:21.657Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vows-vows": {
       "id": "vows-vows",
@@ -549,15 +549,15 @@
         "services"
       ],
       "rating": null,
-      "currentRank": 1170,
+      "currentRank": 1265,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-06-17T00:38:36.833Z",
-      "updatedAt": "2026-12-30T02:44:13.965Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:47:15.364Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "epitome-epitome": {
       "id": "epitome-epitome",
@@ -572,15 +572,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 789,
+      "currentRank": 792,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-06-16T00:39:15.558Z",
-      "updatedAt": "2026-12-30T02:04:08.610Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.620Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nexus-nexus": {
       "id": "nexus-nexus",
@@ -595,15 +595,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 810,
+      "currentRank": 814,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-06-13T00:38:33.564Z",
-      "updatedAt": "2026-12-30T01:47:34.465Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:18.751Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "wave-wave": {
       "id": "wave-wave",
@@ -618,15 +618,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 812,
+      "currentRank": 809,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-06-05T00:40:37.821Z",
-      "updatedAt": "2026-12-30T02:51:33.766Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:38.563Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "gravity-gravity": {
       "id": "gravity-gravity",
@@ -641,15 +641,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 755,
+      "currentRank": 761,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-06-05T00:40:37.786Z",
-      "updatedAt": "2026-12-30T02:04:05.598Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:19.217Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "noble-noble": {
       "id": "noble-noble",
@@ -664,15 +664,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 1146,
+      "currentRank": 1275,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2026-05-22T00:31:30.210Z",
-      "updatedAt": "2026-12-30T01:47:43.622Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:27.513Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "highstreet-highstreet": {
       "id": "highstreet-highstreet",
@@ -687,15 +687,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 754,
+      "currentRank": 753,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-05-15T00:30:54.288Z",
-      "updatedAt": "2026-12-30T02:04:05.439Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.901Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "discovery-discovery": {
       "id": "discovery-discovery",
@@ -710,15 +710,15 @@
         "clothing"
       ],
       "rating": "0%",
-      "currentRank": 785,
+      "currentRank": 745,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-05-14T00:30:32.756Z",
-      "updatedAt": "2026-12-30T02:04:07.365Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.275Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "renovate-renovate": {
       "id": "renovate-renovate",
@@ -740,8 +740,8 @@
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2026-05-14T00:30:32.730Z",
-      "updatedAt": "2026-12-30T02:28:34.650Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:46.066Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "agnes-agnes": {
       "id": "agnes-agnes",
@@ -756,15 +756,15 @@
         "kids"
       ],
       "rating": "100%",
-      "currentRank": 1377,
+      "currentRank": 1341,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-05-12T00:30:48.082Z",
-      "updatedAt": "2026-12-30T02:39:00.945Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:40.138Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "granivio-granivio": {
       "id": "granivio-granivio",
@@ -779,15 +779,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 1179,
+      "currentRank": 1133,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-05-06T00:30:21.277Z",
-      "updatedAt": "2026-12-30T02:28:40.221Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:51.353Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "venice-venice": {
       "id": "venice-venice",
@@ -809,8 +809,8 @@
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2026-05-05T00:30:08.298Z",
-      "updatedAt": "2026-12-30T01:47:34.088Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:18.593Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mivo-mivo": {
       "id": "mivo-mivo",
@@ -825,15 +825,15 @@
         "pets"
       ],
       "rating": "100%",
-      "currentRank": 752,
+      "currentRank": 757,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-05-01T00:30:31.382Z",
-      "updatedAt": "2026-12-30T02:43:07.199Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:45:56.664Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "runase-runase": {
       "id": "runase-runase",
@@ -848,15 +848,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 758,
+      "currentRank": 766,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-04-30T00:30:35.463Z",
-      "updatedAt": "2026-12-30T02:04:05.770Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:19.376Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "styra-styra": {
       "id": "styra-styra",
@@ -871,15 +871,15 @@
         "shoes"
       ],
       "rating": null,
-      "currentRank": 738,
+      "currentRank": 735,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-04-22T00:30:18.220Z",
-      "updatedAt": "2026-12-30T02:46:45.025Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:45.058Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "july-july": {
       "id": "july-july",
@@ -894,15 +894,15 @@
         "beauty"
       ],
       "rating": "90%",
-      "currentRank": 264,
+      "currentRank": 261,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 10,
       "previousReviews": 10,
       "reviewsChange": 0,
       "createdAt": "2026-04-16T00:29:25.200Z",
-      "updatedAt": "2026-12-30T01:47:21.070Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:10.005Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "milano-milano": {
       "id": "milano-milano",
@@ -924,8 +924,8 @@
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2026-04-14T00:29:53.686Z",
-      "updatedAt": "2026-12-30T02:04:08.090Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.465Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "athora-athora": {
       "id": "athora-athora",
@@ -940,15 +940,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 58,
+      "currentRank": 53,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 31,
       "previousReviews": 31,
       "reviewsChange": 0,
       "createdAt": "2026-04-11T00:28:55.233Z",
-      "updatedAt": "2026-12-30T02:03:34.265Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.713Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "poetic-poetic": {
       "id": "poetic-poetic",
@@ -963,15 +963,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 786,
+      "currentRank": 788,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2026-04-08T00:29:05.343Z",
-      "updatedAt": "2026-12-30T02:36:11.398Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:48.346Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "shift-shift": {
       "id": "shift-shift",
@@ -986,15 +986,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 809,
+      "currentRank": 811,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-04-08T00:29:05.337Z",
-      "updatedAt": "2026-12-30T02:28:34.803Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:46.381Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "elegance-elegance": {
       "id": "elegance-elegance",
@@ -1009,15 +1009,15 @@
         "art"
       ],
       "rating": "100%",
-      "currentRank": 728,
+      "currentRank": 731,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-04-07T00:29:20.283Z",
-      "updatedAt": "2026-12-30T01:32:31.072Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:36:26.621Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "atlas-atlas": {
       "id": "atlas-atlas",
@@ -1039,8 +1039,8 @@
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-03-25T00:28:37.852Z",
-      "updatedAt": "2026-12-30T02:09:45.986Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:52.388Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zap-zap": {
       "id": "zap-zap",
@@ -1055,15 +1055,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 793,
+      "currentRank": 796,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2026-03-24T00:28:33.579Z",
-      "updatedAt": "2026-12-30T02:18:06.824Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:55.143Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "dynamic-dynamic": {
       "id": "dynamic-dynamic",
@@ -1078,15 +1078,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 808,
+      "currentRank": 817,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2026-03-11T00:28:18.575Z",
-      "updatedAt": "2026-12-30T01:47:34.307Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:18.917Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "prompt-prompt": {
       "id": "prompt-prompt",
@@ -1101,15 +1101,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 798,
+      "currentRank": 802,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2026-03-03T00:28:06.180Z",
-      "updatedAt": "2026-12-30T02:09:51.135Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:55.932Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pebble-pebble": {
       "id": "pebble-pebble",
@@ -1124,15 +1124,15 @@
         "kids"
       ],
       "rating": "99%",
-      "currentRank": 26,
+      "currentRank": 25,
       "previousRank": null,
       "rankChange": null,
-      "currentReviews": 81,
+      "currentReviews": 82,
       "previousReviews": 81,
-      "reviewsChange": 0,
+      "reviewsChange": 1,
       "createdAt": "2026-02-25T00:27:51.516Z",
-      "updatedAt": "2026-12-30T02:38:54.503Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:33.858Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "gentech-gentech": {
       "id": "gentech-gentech",
@@ -1147,15 +1147,15 @@
         "office"
       ],
       "rating": "100%",
-      "currentRank": 271,
+      "currentRank": 264,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2026-02-11T00:27:11.298Z",
-      "updatedAt": "2026-12-30T02:40:18.484Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:42:58.933Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "seventh-seventh": {
       "id": "seventh-seventh",
@@ -1170,15 +1170,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 338,
+      "currentRank": 331,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2026-02-10T00:27:16.318Z",
-      "updatedAt": "2026-12-30T02:03:50.589Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.478Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zeal-zeal": {
       "id": "zeal-zeal",
@@ -1193,15 +1193,15 @@
         "wellness"
       ],
       "rating": "100%",
-      "currentRank": 274,
+      "currentRank": 266,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2026-01-30T00:28:22.485Z",
-      "updatedAt": "2026-12-30T02:56:39.834Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:50.633Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "force-force": {
       "id": "force-force",
@@ -1216,15 +1216,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 256,
+      "currentRank": 254,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 6,
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2026-01-27T00:27:16.758Z",
-      "updatedAt": "2026-12-30T02:09:46.310Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:52.859Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "poco-poco": {
       "id": "poco-poco",
@@ -1239,15 +1239,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 346,
+      "currentRank": 341,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 15,
       "previousReviews": 15,
       "reviewsChange": 0,
       "createdAt": "2026-01-13T00:26:43.583Z",
-      "updatedAt": "2026-12-30T02:18:02.398Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:50.700Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zenith-zenith": {
       "id": "zenith-zenith",
@@ -1262,15 +1262,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 241,
+      "currentRank": 239,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 17,
       "previousReviews": 17,
       "reviewsChange": 0,
       "createdAt": "2026-01-13T00:26:43.572Z",
-      "updatedAt": "2026-12-30T02:03:46.550Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:03.847Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "filo-filo": {
       "id": "filo-filo",
@@ -1285,15 +1285,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 737,
+      "currentRank": 740,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-01-13T00:26:43.561Z",
-      "updatedAt": "2026-12-30T02:04:03.091Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:17.647Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "unity-unity": {
       "id": "unity-unity",
@@ -1308,15 +1308,15 @@
         "wellness"
       ],
       "rating": "100%",
-      "currentRank": 345,
+      "currentRank": 340,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2026-01-10T00:26:35.402Z",
-      "updatedAt": "2026-12-30T02:56:40.309Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:51.093Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sweet-sweet": {
       "id": "sweet-sweet",
@@ -1331,15 +1331,15 @@
         "food-and-drink"
       ],
       "rating": null,
-      "currentRank": 1235,
+      "currentRank": 1094,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2025-12-25T00:26:09.021Z",
-      "updatedAt": "2026-12-30T02:18:13.549Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:20:00.533Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "metro-metro": {
       "id": "metro-metro",
@@ -1354,15 +1354,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 746,
+      "currentRank": 752,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-12-10T00:26:13.806Z",
-      "updatedAt": "2026-12-30T02:28:33.720Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:45.115Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "homage-homage": {
       "id": "homage-homage",
@@ -1377,15 +1377,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1284,
+      "currentRank": 1270,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-12-10T00:26:13.799Z",
-      "updatedAt": "2026-12-30T02:04:24.985Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:35.922Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "victory-victory": {
       "id": "victory-victory",
@@ -1400,15 +1400,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 255,
+      "currentRank": 249,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 10,
       "previousReviews": 10,
       "reviewsChange": 0,
       "createdAt": "2025-12-03T00:26:06.451Z",
-      "updatedAt": "2026-12-30T02:18:00.980Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:49.157Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vetro-vetro": {
       "id": "vetro-vetro",
@@ -1423,15 +1423,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 138,
+      "currentRank": 142,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 37,
       "previousReviews": 37,
       "reviewsChange": 0,
       "createdAt": "2025-12-02T00:26:07.785Z",
-      "updatedAt": "2026-12-30T01:47:18.522Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:08.064Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "flaunt-flaunt": {
       "id": "flaunt-flaunt",
@@ -1446,15 +1446,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 358,
+      "currentRank": 355,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-11-26T00:25:50.035Z",
-      "updatedAt": "2026-12-30T02:03:52.199Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:08.093Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mix-mix": {
       "id": "mix-mix",
@@ -1469,15 +1469,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 507,
+      "currentRank": 273,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-11-25T00:25:49.147Z",
-      "updatedAt": "2026-12-30T02:09:46.471Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:53.164Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "supreme-supreme": {
       "id": "supreme-supreme",
@@ -1492,15 +1492,15 @@
         "clothing"
       ],
       "rating": "88%",
-      "currentRank": 333,
+      "currentRank": 325,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 17,
       "previousReviews": 17,
       "reviewsChange": 0,
       "createdAt": "2025-11-18T00:25:51.187Z",
-      "updatedAt": "2026-12-30T02:03:49.909Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:06.858Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "fullframe-fullframe": {
       "id": "fullframe-fullframe",
@@ -1515,15 +1515,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 1131,
+      "currentRank": 1127,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2025-11-13T00:25:22.323Z",
-      "updatedAt": "2026-12-30T02:28:39.536Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:51.038Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stockist-stockist": {
       "id": "stockist-stockist",
@@ -1538,15 +1538,15 @@
         "office"
       ],
       "rating": "100%",
-      "currentRank": 276,
+      "currentRank": 346,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-11-11T00:25:20.774Z",
-      "updatedAt": "2026-12-30T02:40:18.806Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:42:59.555Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zyra-zyra": {
       "id": "zyra-zyra",
@@ -1561,15 +1561,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 729,
+      "currentRank": 744,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-11-04T00:32:10.603Z",
-      "updatedAt": "2026-12-30T02:04:02.650Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.119Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "maximize-maximize": {
       "id": "maximize-maximize",
@@ -1584,15 +1584,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 27,
+      "currentRank": 26,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 64,
       "previousReviews": 64,
       "reviewsChange": 0,
       "createdAt": "2025-11-04T00:32:10.586Z",
-      "updatedAt": "2026-12-30T02:09:40.449Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.688Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "krank-krank": {
       "id": "krank-krank",
@@ -1607,15 +1607,15 @@
         "hardware"
       ],
       "rating": "97%",
-      "currentRank": 108,
+      "currentRank": 105,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 29,
       "previousReviews": 29,
       "reviewsChange": 0,
       "createdAt": "2025-10-22T00:30:52.202Z",
-      "updatedAt": "2026-12-30T02:21:04.597Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:23:04.578Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "flute-flute": {
       "id": "flute-flute",
@@ -1630,15 +1630,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 762,
+      "currentRank": 776,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-10-21T00:29:13.692Z",
-      "updatedAt": "2026-12-30T02:04:05.927Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.152Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "line-line": {
       "id": "line-line",
@@ -1653,15 +1653,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 759,
+      "currentRank": 762,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-10-21T00:29:13.686Z",
-      "updatedAt": "2026-12-30T01:47:32.719Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:17.965Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "purity-purity": {
       "id": "purity-purity",
@@ -1676,15 +1676,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 57,
+      "currentRank": 55,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 140,
       "previousReviews": 140,
       "reviewsChange": 0,
       "createdAt": "2025-09-30T00:31:06.524Z",
-      "updatedAt": "2026-12-30T01:47:17.290Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.934Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "beautify-beautify": {
       "id": "beautify-beautify",
@@ -1699,15 +1699,15 @@
         "beauty"
       ],
       "rating": "71%",
-      "currentRank": 730,
+      "currentRank": 737,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-09-17T00:03:46.931Z",
-      "updatedAt": "2026-12-30T01:47:32.405Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:17.647Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "elemento-elemento": {
       "id": "elemento-elemento",
@@ -1722,15 +1722,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1329,
+      "currentRank": 1158,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-09-03T00:02:10.459Z",
-      "updatedAt": "2026-12-30T02:04:26.543Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:33.126Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lollipop-lollipop": {
       "id": "lollipop-lollipop",
@@ -1745,15 +1745,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 244,
+      "currentRank": 240,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-08-28T00:02:20.118Z",
-      "updatedAt": "2026-12-30T01:47:20.736Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:09.667Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "haven-haven": {
       "id": "haven-haven",
@@ -1768,15 +1768,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 287,
+      "currentRank": 360,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-08-26T00:02:09.465Z",
-      "updatedAt": "2026-12-30T02:28:25.954Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:38.515Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "rad-rad": {
       "id": "rad-rad",
@@ -1791,15 +1791,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 826,
+      "currentRank": 1034,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-08-20T00:02:09.482Z",
-      "updatedAt": "2026-12-30T01:47:35.087Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:23.308Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "edge-edge": {
       "id": "edge-edge",
@@ -1814,15 +1814,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 70,
+      "currentRank": 63,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 21,
       "previousReviews": 21,
       "reviewsChange": 0,
       "createdAt": "2025-08-06T00:02:14.926Z",
-      "updatedAt": "2026-12-30T02:36:00.782Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:38.235Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "allure-allure": {
       "id": "allure-allure",
@@ -1837,15 +1837,15 @@
         "clothing"
       ],
       "rating": "91%",
-      "currentRank": 50,
+      "currentRank": 45,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 34,
       "previousReviews": 34,
       "reviewsChange": 0,
       "createdAt": "2025-07-30T00:02:11.934Z",
-      "updatedAt": "2026-12-30T02:03:33.466Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.058Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "grove-grove": {
       "id": "grove-grove",
@@ -1860,15 +1860,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 765,
+      "currentRank": 764,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-07-29T00:02:11.980Z",
-      "updatedAt": "2026-12-30T02:36:11.072Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:47.876Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "adorn-adorn": {
       "id": "adorn-adorn",
@@ -1883,15 +1883,15 @@
         "beauty"
       ],
       "rating": "97%",
-      "currentRank": 289,
+      "currentRank": 168,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 30,
       "previousReviews": 30,
       "reviewsChange": 0,
       "createdAt": "2025-07-25T00:02:08.750Z",
-      "updatedAt": "2026-12-30T01:47:19.751Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:08.690Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lyra-lyra": {
       "id": "lyra-lyra",
@@ -1906,15 +1906,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 272,
+      "currentRank": 265,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 15,
       "previousReviews": 15,
       "reviewsChange": 0,
       "createdAt": "2025-07-24T09:12:07.645Z",
-      "updatedAt": "2026-12-30T02:36:03.550Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:40.554Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "andaman-andaman": {
       "id": "andaman-andaman",
@@ -1929,15 +1929,15 @@
         "clothing"
       ],
       "rating": "93%",
-      "currentRank": 776,
+      "currentRank": 779,
       "previousRank": 4,
       "rankChange": -235,
       "currentReviews": 15,
       "previousReviews": 15,
       "reviewsChange": 0,
       "createdAt": "2025-07-19T00:02:07.587Z",
-      "updatedAt": "2026-12-30T02:04:06.865Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:20.310Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "swipe-swipe": {
       "id": "swipe-swipe",
@@ -1952,15 +1952,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 357,
+      "currentRank": 354,
       "previousRank": 236,
       "rankChange": -614,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.769Z",
-      "updatedAt": "2026-12-30T02:03:51.949Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:08.402Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "fame-fame": {
       "id": "fame-fame",
@@ -1982,8 +1982,8 @@
       "previousReviews": 17,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.740Z",
-      "updatedAt": "2026-12-30T02:04:06.548Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:19.690Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "north-north": {
       "id": "north-north",
@@ -1998,15 +1998,15 @@
         "clothing"
       ],
       "rating": "87%",
-      "currentRank": 348,
+      "currentRank": 343,
       "previousRank": 837,
       "rankChange": -1,
       "currentReviews": 30,
       "previousReviews": 30,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.687Z",
-      "updatedAt": "2026-12-30T02:03:51.127Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.789Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "normcore-normcore": {
       "id": "normcore-normcore",
@@ -2021,15 +2021,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 207,
+      "currentRank": 222,
       "previousRank": 828,
       "rankChange": 218,
       "currentReviews": 35,
       "previousReviews": 35,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.606Z",
-      "updatedAt": "2026-12-30T02:28:23.616Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:35.808Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "atlantic-atlantic": {
       "id": "atlantic-atlantic",
@@ -2051,8 +2051,8 @@
       "previousReviews": 226,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.552Z",
-      "updatedAt": "2026-12-30T02:36:01.683Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:38.698Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "piano-piano": {
       "id": "piano-piano",
@@ -2067,15 +2067,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 86,
+      "currentRank": 84,
       "previousRank": 717,
       "rankChange": 629,
       "currentReviews": 42,
       "previousReviews": 42,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.530Z",
-      "updatedAt": "2026-12-30T02:03:37.057Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:56.241Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "abode-abode": {
       "id": "abode-abode",
@@ -2090,15 +2090,15 @@
         "garden"
       ],
       "rating": "88%",
-      "currentRank": 337,
+      "currentRank": 329,
       "previousRank": 83,
       "rankChange": 1,
       "currentReviews": 17,
       "previousReviews": 17,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.516Z",
-      "updatedAt": "2026-12-30T02:20:02.726Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:21:57.704Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "madrid-madrid": {
       "id": "madrid-madrid",
@@ -2120,8 +2120,8 @@
       "previousReviews": 62,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.482Z",
-      "updatedAt": "2026-12-30T02:03:34.422Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.257Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "essentials-essentials": {
       "id": "essentials-essentials",
@@ -2136,15 +2136,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 277,
+      "currentRank": 271,
       "previousRank": 526,
       "rankChange": -179,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.477Z",
-      "updatedAt": "2026-12-30T02:03:47.815Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:05.290Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "copenhagen-copenhagen": {
       "id": "copenhagen-copenhagen",
@@ -2159,15 +2159,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 766,
+      "currentRank": 767,
       "previousRank": 788,
       "rankChange": 147,
       "currentReviews": 14,
       "previousReviews": 14,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.417Z",
-      "updatedAt": "2026-12-30T02:04:06.393Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:19.532Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "takeout-takeout": {
       "id": "takeout-takeout",
@@ -2182,15 +2182,15 @@
         "food-and-drink"
       ],
       "rating": "67%",
-      "currentRank": 801,
+      "currentRank": 760,
       "previousRank": 652,
       "rankChange": -196,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.412Z",
-      "updatedAt": "2026-12-30T02:18:06.974Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:54.806Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "divide-divide": {
       "id": "divide-divide",
@@ -2205,15 +2205,15 @@
         "toys"
       ],
       "rating": "92%",
-      "currentRank": 360,
+      "currentRank": 361,
       "previousRank": 388,
       "rankChange": -216,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.311Z",
-      "updatedAt": "2026-12-30T02:53:25.221Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:31.412Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "neat-neat": {
       "id": "neat-neat",
@@ -2228,15 +2228,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 114,
+      "currentRank": 117,
       "previousRank": 171,
       "rankChange": -446,
       "currentReviews": 24,
       "previousReviews": 24,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.306Z",
-      "updatedAt": "2026-12-30T02:03:39.791Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.616Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "eurus-eurus": {
       "id": "eurus-eurus",
@@ -2251,15 +2251,15 @@
         "beauty"
       ],
       "rating": "99%",
-      "currentRank": 14,
+      "currentRank": 13,
       "previousRank": 14,
       "rankChange": -653,
-      "currentReviews": 635,
-      "previousReviews": 633,
-      "reviewsChange": 2,
+      "currentReviews": 636,
+      "previousReviews": 635,
+      "reviewsChange": 1,
       "createdAt": "2025-07-18T03:53:21.216Z",
-      "updatedAt": "2026-12-30T01:47:16.327Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:05.609Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vision-vision": {
       "id": "vision-vision",
@@ -2274,15 +2274,15 @@
         "electronics"
       ],
       "rating": "88%",
-      "currentRank": 182,
+      "currentRank": 185,
       "previousRank": 660,
       "rankChange": -4,
       "currentReviews": 147,
       "previousReviews": 147,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.198Z",
-      "updatedAt": "2026-12-30T02:09:43.946Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:51.307Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "outsiders-outsiders": {
       "id": "outsiders-outsiders",
@@ -2297,15 +2297,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 183,
+      "currentRank": 118,
       "previousRank": 829,
       "rankChange": 80,
       "currentReviews": 23,
       "previousReviews": 23,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.160Z",
-      "updatedAt": "2026-12-30T02:03:40.144Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.930Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "starlite-starlite": {
       "id": "starlite-starlite",
@@ -2320,15 +2320,15 @@
         "electronics"
       ],
       "rating": "93%",
-      "currentRank": 186,
+      "currentRank": 188,
       "previousRank": 597,
       "rankChange": -150,
       "currentReviews": 30,
       "previousReviews": 30,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.156Z",
-      "updatedAt": "2026-12-30T02:09:44.333Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:51.462Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "cascade-cascade": {
       "id": "cascade-cascade",
@@ -2343,15 +2343,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 187,
+      "currentRank": 186,
       "previousRank": 113,
       "rankChange": -456,
       "currentReviews": 100,
       "previousReviews": 100,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.020Z",
-      "updatedAt": "2026-12-30T02:03:43.541Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:01.130Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sitar-sitar": {
       "id": "sitar-sitar",
@@ -2366,15 +2366,15 @@
         "home"
       ],
       "rating": "98%",
-      "currentRank": 178,
+      "currentRank": 177,
       "previousRank": 721,
       "rankChange": 631,
       "currentReviews": 55,
       "previousReviews": 55,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.015Z",
-      "updatedAt": "2026-12-30T02:28:22.516Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:34.695Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "parallax-parallax": {
       "id": "parallax-parallax",
@@ -2389,15 +2389,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 134,
+      "currentRank": 143,
       "previousRank": 336,
       "rankChange": -387,
       "currentReviews": 250,
       "previousReviews": 250,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:21.005Z",
-      "updatedAt": "2026-12-30T02:03:42.263Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:00.024Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nimbus-nimbus": {
       "id": "nimbus-nimbus",
@@ -2412,15 +2412,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 185,
+      "currentRank": 125,
       "previousRank": 302,
       "rankChange": -219,
       "currentReviews": 51,
       "previousReviews": 51,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.893Z",
-      "updatedAt": "2026-12-30T02:03:41.056Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.459Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "empire-empire": {
       "id": "empire-empire",
@@ -2435,15 +2435,15 @@
         "home"
       ],
       "rating": "79%",
-      "currentRank": 71,
+      "currentRank": 65,
       "previousRank": 686,
       "rankChange": 404,
       "currentReviews": 487,
       "previousReviews": 487,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.811Z",
-      "updatedAt": "2026-12-30T02:28:20.287Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:32.909Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zest-zest": {
       "id": "zest-zest",
@@ -2458,15 +2458,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 53,
+      "currentRank": 52,
       "previousRank": 493,
       "rankChange": -292,
       "currentReviews": 238,
       "previousReviews": 238,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.783Z",
-      "updatedAt": "2026-12-30T02:03:34.110Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.887Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "local-local": {
       "id": "local-local",
@@ -2488,8 +2488,8 @@
       "previousReviews": 97,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.761Z",
-      "updatedAt": "2026-12-30T02:17:58.927Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:46.488Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "xtra-xtra": {
       "id": "xtra-xtra",
@@ -2504,15 +2504,15 @@
         "electronics"
       ],
       "rating": "98%",
-      "currentRank": 31,
+      "currentRank": 30,
       "previousRank": 674,
       "rankChange": 411,
       "currentReviews": 415,
       "previousReviews": 415,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.747Z",
-      "updatedAt": "2026-12-30T02:09:40.603Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.839Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "palo-alto-palo-alto": {
       "id": "palo-alto-palo-alto",
@@ -2534,8 +2534,8 @@
       "previousReviews": 314,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.721Z",
-      "updatedAt": "2026-12-30T02:03:32.528Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.081Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "wonder-wonder": {
       "id": "wonder-wonder",
@@ -2550,15 +2550,15 @@
         "beauty"
       ],
       "rating": "99%",
-      "currentRank": 21,
+      "currentRank": 18,
       "previousRank": 469,
       "rankChange": 224,
       "currentReviews": 153,
-      "previousReviews": 152,
-      "reviewsChange": 1,
+      "previousReviews": 153,
+      "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.675Z",
-      "updatedAt": "2026-12-30T01:47:16.640Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.122Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "roam-roam": {
       "id": "roam-roam",
@@ -2573,15 +2573,15 @@
         "clothing"
       ],
       "rating": "80%",
-      "currentRank": 1102,
+      "currentRank": 1092,
       "previousRank": 449,
       "rankChange": 3,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.580Z",
-      "updatedAt": "2026-12-30T02:04:17.256Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:30.927Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "brava-brava": {
       "id": "brava-brava",
@@ -2596,15 +2596,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 1337,
+      "currentRank": 1274,
       "previousRank": 646,
       "rankChange": 204,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.548Z",
-      "updatedAt": "2026-12-30T02:09:56.506Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:59.982Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "atom-atom": {
       "id": "atom-atom",
@@ -2619,15 +2619,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 1101,
+      "currentRank": 1099,
       "previousRank": 441,
       "rankChange": 0,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.543Z",
-      "updatedAt": "2026-12-30T02:18:12.176Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:20:00.857Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "cama-cama": {
       "id": "cama-cama",
@@ -2642,15 +2642,15 @@
         "home"
       ],
       "rating": "86%",
-      "currentRank": 1095,
+      "currentRank": 1077,
       "previousRank": 205,
       "rankChange": -440,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.538Z",
-      "updatedAt": "2026-12-30T02:28:39.075Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:50.418Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "minimalista-minimalista": {
       "id": "minimalista-minimalista",
@@ -2665,15 +2665,15 @@
         "home"
       ],
       "rating": "94%",
-      "currentRank": 118,
+      "currentRank": 112,
       "previousRank": 194,
       "rankChange": -233,
       "currentReviews": 31,
       "previousReviews": 31,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.512Z",
-      "updatedAt": "2026-12-30T02:28:21.744Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:33.568Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "urban-urban": {
       "id": "urban-urban",
@@ -2688,15 +2688,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 948,
+      "currentRank": 1043,
       "previousRank": 193,
       "rankChange": -446,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.501Z",
-      "updatedAt": "2026-12-30T02:28:37.841Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:50.262Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "soul-soul": {
       "id": "soul-soul",
@@ -2711,15 +2711,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 283,
+      "currentRank": 359,
       "previousRank": 632,
       "rankChange": 208,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.490Z",
-      "updatedAt": "2026-12-30T02:03:52.664Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:08.566Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "portland-portland": {
       "id": "portland-portland",
@@ -2734,15 +2734,15 @@
         "entertainment"
       ],
       "rating": "100%",
-      "currentRank": 783,
+      "currentRank": 785,
       "previousRank": 409,
       "rankChange": -430,
       "currentReviews": 14,
       "previousReviews": 14,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.433Z",
-      "updatedAt": "2026-12-30T02:11:09.068Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:13:11.403Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "select-select": {
       "id": "select-select",
@@ -2757,15 +2757,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 885,
+      "currentRank": 899,
       "previousRank": 772,
       "rankChange": 600,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.376Z",
-      "updatedAt": "2026-12-30T02:04:11.778Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:24.043Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pesto-pesto": {
       "id": "pesto-pesto",
@@ -2780,15 +2780,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 340,
+      "currentRank": 336,
       "previousRank": 615,
       "rankChange": -3,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.364Z",
-      "updatedAt": "2026-12-30T02:18:02.242Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:50.541Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "grid-grid": {
       "id": "grid-grid",
@@ -2803,15 +2803,15 @@
         "beauty"
       ],
       "rating": "90%",
-      "currentRank": 152,
+      "currentRank": 140,
       "previousRank": 164,
       "rankChange": -231,
       "currentReviews": 140,
       "previousReviews": 140,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.321Z",
-      "updatedAt": "2026-12-30T01:47:18.150Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:07.269Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "masonry-masonry": {
       "id": "masonry-masonry",
@@ -2826,15 +2826,15 @@
         "clothing"
       ],
       "rating": "89%",
-      "currentRank": 899,
+      "currentRank": 970,
       "previousRank": 397,
       "rankChange": -216,
       "currentReviews": 56,
       "previousReviews": 56,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.313Z",
-      "updatedAt": "2026-12-30T02:04:12.307Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:28.057Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "capital-capital": {
       "id": "capital-capital",
@@ -2849,15 +2849,15 @@
         "sports"
       ],
       "rating": "89%",
-      "currentRank": 254,
+      "currentRank": 257,
       "previousRank": 165,
       "rankChange": 3,
       "currentReviews": 135,
       "previousReviews": 135,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.307Z",
-      "updatedAt": "2026-12-30T02:51:28.301Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:32.685Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "forge-forge": {
       "id": "forge-forge",
@@ -2872,15 +2872,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 259,
+      "currentRank": 255,
       "previousRank": 611,
       "rankChange": 448,
       "currentReviews": 15,
       "previousReviews": 15,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.302Z",
-      "updatedAt": "2026-12-30T02:36:03.390Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:40.399Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "keystone-keystone": {
       "id": "keystone-keystone",
@@ -2895,15 +2895,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 253,
+      "currentRank": 248,
       "previousRank": 827,
       "rankChange": 0,
       "currentReviews": 12,
       "previousReviews": 12,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.216Z",
-      "updatedAt": "2026-12-30T02:03:47.033Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.179Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "king-king": {
       "id": "king-king",
@@ -2918,15 +2918,15 @@
         "clothing"
       ],
       "rating": "88%",
-      "currentRank": 266,
+      "currentRank": 334,
       "previousRank": 746,
       "rankChange": 182,
       "currentReviews": 26,
       "previousReviews": 26,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.172Z",
-      "updatedAt": "2026-12-30T02:03:50.962Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.978Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "monochrome-monochrome": {
       "id": "monochrome-monochrome",
@@ -2941,15 +2941,15 @@
         "art"
       ],
       "rating": "90%",
-      "currentRank": 106,
+      "currentRank": 119,
       "previousRank": 343,
       "rankChange": -384,
       "currentReviews": 30,
       "previousReviews": 30,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.162Z",
-      "updatedAt": "2026-12-30T01:32:21.724Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:36:21.047Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "koto-koto": {
       "id": "koto-koto",
@@ -2964,15 +2964,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 116,
+      "currentRank": 123,
       "previousRank": 135,
       "rankChange": -2,
       "currentReviews": 38,
       "previousReviews": 38,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.149Z",
-      "updatedAt": "2026-12-30T02:03:40.821Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.304Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "energy-energy": {
       "id": "energy-energy",
@@ -2987,15 +2987,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 191,
+      "currentRank": 194,
       "previousRank": 134,
       "rankChange": -458,
       "currentReviews": 26,
       "previousReviews": 26,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.143Z",
-      "updatedAt": "2026-12-30T02:51:27.655Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:32.058Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "loft-loft": {
       "id": "loft-loft",
@@ -3010,15 +3010,15 @@
         "home"
       ],
       "rating": "91%",
-      "currentRank": 226,
+      "currentRank": 215,
       "previousRank": 374,
       "rankChange": 239,
       "currentReviews": 175,
       "previousReviews": 175,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.137Z",
-      "updatedAt": "2026-12-30T02:28:23.463Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:35.961Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "colors-colors": {
       "id": "colors-colors",
@@ -3033,15 +3033,15 @@
         "sports"
       ],
       "rating": "93%",
-      "currentRank": 223,
+      "currentRank": 218,
       "previousRank": 372,
       "rankChange": 239,
       "currentReviews": 106,
       "previousReviews": 106,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.128Z",
-      "updatedAt": "2026-12-30T02:51:27.817Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:32.219Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sunrise-sunrise": {
       "id": "sunrise-sunrise",
@@ -3056,15 +3056,15 @@
         "toys"
       ],
       "rating": "93%",
-      "currentRank": 156,
+      "currentRank": 157,
       "previousRank": 587,
       "rankChange": 219,
       "currentReviews": 123,
       "previousReviews": 123,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.112Z",
-      "updatedAt": "2026-12-30T02:53:24.424Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:30.620Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "galleria-galleria": {
       "id": "galleria-galleria",
@@ -3079,15 +3079,15 @@
         "bags"
       ],
       "rating": "99%",
-      "currentRank": 133,
+      "currentRank": 128,
       "previousRank": 360,
       "rankChange": 234,
       "currentReviews": 162,
       "previousReviews": 162,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.091Z",
-      "updatedAt": "2026-12-30T01:38:22.639Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:09.281Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "responsive-responsive": {
       "id": "responsive-responsive",
@@ -3102,15 +3102,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 195,
+      "currentRank": 200,
       "previousRank": 121,
       "rankChange": -1,
       "currentReviews": 341,
       "previousReviews": 341,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.082Z",
-      "updatedAt": "2026-12-30T02:03:45.298Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:01.916Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "story-story": {
       "id": "story-story",
@@ -3125,15 +3125,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 122,
+      "currentRank": 116,
       "previousRank": 572,
       "rankChange": 11,
       "currentReviews": 22,
       "previousReviews": 22,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.070Z",
-      "updatedAt": "2026-12-30T02:03:39.632Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.771Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mr-parker-mr-parker": {
       "id": "mr-parker-mr-parker",
@@ -3148,15 +3148,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 90,
+      "currentRank": 96,
       "previousRank": 119,
       "rankChange": -2,
       "currentReviews": 207,
       "previousReviews": 207,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.064Z",
-      "updatedAt": "2026-12-30T02:03:38.822Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:56.879Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stockmart-stockmart": {
       "id": "stockmart-stockmart",
@@ -3171,15 +3171,15 @@
         "electronics"
       ],
       "rating": "97%",
-      "currentRank": 194,
+      "currentRank": 148,
       "previousRank": 820,
       "rankChange": -1,
       "currentReviews": 30,
       "previousReviews": 30,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.048Z",
-      "updatedAt": "2026-12-30T02:09:43.449Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.844Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "align-align": {
       "id": "align-align",
@@ -3201,8 +3201,8 @@
       "previousReviews": 39,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.036Z",
-      "updatedAt": "2026-12-30T01:47:18.832Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:08.220Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "paper-paper": {
       "id": "paper-paper",
@@ -3217,15 +3217,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "96%",
-      "currentRank": 217,
+      "currentRank": 208,
       "previousRank": 568,
       "rankChange": -165,
       "currentReviews": 53,
       "previousReviews": 53,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:20.023Z",
-      "updatedAt": "2026-12-30T02:36:02.775Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:39.467Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "california-california": {
       "id": "california-california",
@@ -3240,15 +3240,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 219,
+      "currentRank": 210,
       "previousRank": 112,
       "rankChange": 9,
       "currentReviews": 82,
       "previousReviews": 82,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.990Z",
-      "updatedAt": "2026-12-30T02:03:45.603Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:03.040Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "alchemy-alchemy": {
       "id": "alchemy-alchemy",
@@ -3263,15 +3263,15 @@
         "sports"
       ],
       "rating": "98%",
-      "currentRank": 110,
+      "currentRank": 115,
       "previousRank": 337,
       "rankChange": 6,
       "currentReviews": 58,
       "previousReviews": 58,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.985Z",
-      "updatedAt": "2026-12-30T02:51:27.018Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:31.904Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mavon-mavon": {
       "id": "mavon-mavon",
@@ -3286,15 +3286,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 426,
+      "currentRank": 615,
       "previousRank": 583,
       "rankChange": -155,
       "currentReviews": 31,
       "previousReviews": 31,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.941Z",
-      "updatedAt": "2026-12-30T02:04:00.153Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:11.466Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "veena-veena": {
       "id": "veena-veena",
@@ -3309,15 +3309,15 @@
         "electronics"
       ],
       "rating": "99%",
-      "currentRank": 115,
+      "currentRank": 113,
       "previousRank": 325,
       "rankChange": -221,
       "currentReviews": 110,
       "previousReviews": 110,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.856Z",
-      "updatedAt": "2026-12-30T02:09:42.976Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.379Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "spark-spark": {
       "id": "spark-spark",
@@ -3332,15 +3332,15 @@
         "clothing"
       ],
       "rating": "92%",
-      "currentRank": 130,
+      "currentRank": 127,
       "previousRank": 549,
       "rankChange": 449,
       "currentReviews": 38,
-      "previousReviews": 37,
-      "reviewsChange": 1,
+      "previousReviews": 38,
+      "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.803Z",
-      "updatedAt": "2026-12-30T02:03:41.212Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:59.708Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "toyo-toyo": {
       "id": "toyo-toyo",
@@ -3355,15 +3355,15 @@
         "toys"
       ],
       "rating": "95%",
-      "currentRank": 81,
+      "currentRank": 82,
       "previousRank": 532,
       "rankChange": 451,
       "currentReviews": 20,
       "previousReviews": 20,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.798Z",
-      "updatedAt": "2026-12-30T02:53:24.268Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:30.465Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "startup-startup": {
       "id": "startup-startup",
@@ -3378,15 +3378,15 @@
         "beauty"
       ],
       "rating": "83%",
-      "currentRank": 342,
+      "currentRank": 339,
       "previousRank": 706,
       "rankChange": 180,
       "currentReviews": 103,
       "previousReviews": 103,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.776Z",
-      "updatedAt": "2026-12-30T01:47:22.922Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:11.308Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vantage-vantage": {
       "id": "vantage-vantage",
@@ -3401,15 +3401,15 @@
         "beauty"
       ],
       "rating": "93%",
-      "currentRank": 136,
+      "currentRank": 132,
       "previousRank": 525,
       "rankChange": 431,
       "currentReviews": 230,
       "previousReviews": 230,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.737Z",
-      "updatedAt": "2026-12-30T01:47:17.769Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:07.755Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "satoshi-satoshi": {
       "id": "satoshi-satoshi",
@@ -3424,15 +3424,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 73,
+      "currentRank": 70,
       "previousRank": 702,
       "rankChange": -1,
       "currentReviews": 33,
       "previousReviews": 33,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.730Z",
-      "updatedAt": "2026-12-30T02:03:36.229Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.922Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "bullet-bullet": {
       "id": "bullet-bullet",
@@ -3447,15 +3447,15 @@
         "beauty"
       ],
       "rating": "94%",
-      "currentRank": 95,
+      "currentRank": 97,
       "previousRank": 534,
       "rankChange": 2,
       "currentReviews": 35,
       "previousReviews": 35,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.716Z",
-      "updatedAt": "2026-12-30T01:47:17.448Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:07.106Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "athens-athens": {
       "id": "athens-athens",
@@ -3477,8 +3477,8 @@
       "previousReviews": 80,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.680Z",
-      "updatedAt": "2026-12-30T02:21:04.434Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:23:04.423Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "beyond-beyond": {
       "id": "beyond-beyond",
@@ -3493,15 +3493,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "93%",
-      "currentRank": 124,
+      "currentRank": 130,
       "previousRank": 300,
       "rankChange": -217,
       "currentReviews": 75,
       "previousReviews": 75,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.674Z",
-      "updatedAt": "2026-12-30T02:36:01.887Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:38.854Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "refine-refine": {
       "id": "refine-refine",
@@ -3516,15 +3516,15 @@
         "sports"
       ],
       "rating": "79%",
-      "currentRank": 1067,
+      "currentRank": 1072,
       "previousRank": 47,
       "rankChange": -639,
       "currentReviews": 29,
       "previousReviews": 29,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.549Z",
-      "updatedAt": "2026-12-30T02:51:36.629Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:41.032Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "aurora-aurora": {
       "id": "aurora-aurora",
@@ -3539,15 +3539,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 65,
+      "currentRank": 62,
       "previousRank": 288,
       "rankChange": 234,
       "currentReviews": 63,
       "previousReviews": 63,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.542Z",
-      "updatedAt": "2026-12-30T02:03:35.066Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.423Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "gain-gain": {
       "id": "gain-gain",
@@ -3562,15 +3562,15 @@
         "clothing"
       ],
       "rating": "90%",
-      "currentRank": 66,
+      "currentRank": 64,
       "previousRank": 281,
       "rankChange": -407,
       "currentReviews": 83,
       "previousReviews": 83,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.503Z",
-      "updatedAt": "2026-12-30T02:03:35.410Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.586Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pastarina-pastarina": {
       "id": "pastarina-pastarina",
@@ -3585,15 +3585,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 1248,
+      "currentRank": 1264,
       "previousRank": 57,
       "rankChange": -478,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.473Z",
-      "updatedAt": "2026-12-30T02:18:14.024Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:20:05.471Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sahara-sahara": {
       "id": "sahara-sahara",
@@ -3615,8 +3615,8 @@
       "previousReviews": 107,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.467Z",
-      "updatedAt": "2026-12-30T02:03:35.742Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.763Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "expanse-expanse": {
       "id": "expanse-expanse",
@@ -3631,15 +3631,15 @@
         "home"
       ],
       "rating": "93%",
-      "currentRank": 33,
+      "currentRank": 37,
       "previousRank": 38,
       "rankChange": -236,
       "currentReviews": 341,
       "previousReviews": 341,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.456Z",
-      "updatedAt": "2026-12-30T02:28:20.132Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:32.594Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "blockshop-blockshop": {
       "id": "blockshop-blockshop",
@@ -3654,15 +3654,15 @@
         "beauty"
       ],
       "rating": "96%",
-      "currentRank": 48,
+      "currentRank": 50,
       "previousRank": 489,
       "rankChange": -3,
       "currentReviews": 422,
       "previousReviews": 422,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.410Z",
-      "updatedAt": "2026-12-30T01:47:17.130Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.780Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sleek-sleek": {
       "id": "sleek-sleek",
@@ -3677,15 +3677,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 13,
+      "currentRank": 11,
       "previousRank": 671,
       "rankChange": -5,
       "currentReviews": 631,
       "previousReviews": 631,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.381Z",
-      "updatedAt": "2026-12-30T01:47:16.171Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:05.773Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "xclusive-xclusive": {
       "id": "xclusive-xclusive",
@@ -3700,15 +3700,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "98%",
-      "currentRank": 75,
+      "currentRank": 71,
       "previousRank": 485,
       "rankChange": 457,
       "currentReviews": 176,
       "previousReviews": 176,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.375Z",
-      "updatedAt": "2026-12-30T02:36:01.069Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:38.389Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "reformation-reformation": {
       "id": "reformation-reformation",
@@ -3730,8 +3730,8 @@
       "previousReviews": 259,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.346Z",
-      "updatedAt": "2026-12-30T02:03:33.626Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.390Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "broadcast-broadcast": {
       "id": "broadcast-broadcast",
@@ -3746,15 +3746,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "94%",
-      "currentRank": 16,
+      "currentRank": 15,
       "previousRank": 670,
       "rankChange": -5,
       "currentReviews": 288,
       "previousReviews": 288,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.338Z",
-      "updatedAt": "2026-12-30T02:35:59.910Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:37.764Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "venue-venue": {
       "id": "venue-venue",
@@ -3769,15 +3769,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 28,
+      "currentRank": 27,
       "previousRank": 764,
       "rankChange": 509,
       "currentReviews": 537,
       "previousReviews": 537,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.332Z",
-      "updatedAt": "2026-12-30T02:03:32.371Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:52.922Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "impulse-impulse": {
       "id": "impulse-impulse",
@@ -3792,15 +3792,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 8,
+      "currentRank": 4,
       "previousRank": 252,
       "rankChange": 2,
       "currentReviews": 1307,
       "previousReviews": 1307,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.300Z",
-      "updatedAt": "2026-12-30T02:03:31.882Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:52.096Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "flow-flow": {
       "id": "flow-flow",
@@ -3815,15 +3815,15 @@
         "food-and-drink"
       ],
       "rating": "91%",
-      "currentRank": 59,
+      "currentRank": 57,
       "previousRank": 16,
       "rankChange": -232,
       "currentReviews": 391,
       "previousReviews": 391,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.276Z",
-      "updatedAt": "2026-12-30T02:17:59.242Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:46.795Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "symmetry-symmetry": {
       "id": "symmetry-symmetry",
@@ -3838,15 +3838,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 15,
+      "currentRank": 10,
       "previousRank": 15,
       "rankChange": 5,
       "currentReviews": 393,
       "previousReviews": 393,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.271Z",
-      "updatedAt": "2026-12-30T02:03:32.052Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:52.271Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "primavera-primavera": {
       "id": "primavera-primavera",
@@ -3861,15 +3861,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 268,
+      "currentRank": 335,
       "previousRank": 439,
       "rankChange": -352,
       "currentReviews": 17,
       "previousReviews": 17,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.230Z",
-      "updatedAt": "2026-12-30T02:36:04.639Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:41.645Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "polyform-polyform": {
       "id": "polyform-polyform",
@@ -3884,15 +3884,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 1346,
+      "currentRank": 1155,
       "previousRank": 235,
       "rankChange": -225,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.213Z",
-      "updatedAt": "2026-12-30T02:28:41.378Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:51.662Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lute-lute": {
       "id": "lute-lute",
@@ -3907,15 +3907,15 @@
         "toys"
       ],
       "rating": "100%",
-      "currentRank": 1365,
+      "currentRank": 1361,
       "previousRank": 233,
       "rankChange": -1,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.203Z",
-      "updatedAt": "2026-12-30T02:53:29.233Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:34.739Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "swiss-swiss": {
       "id": "swiss-swiss",
@@ -3930,15 +3930,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 252,
+      "currentRank": 253,
       "previousRank": 232,
       "rankChange": -226,
       "currentReviews": 10,
       "previousReviews": 10,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.198Z",
-      "updatedAt": "2026-12-30T02:28:24.080Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:36.954Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "machina-machina": {
       "id": "machina-machina",
@@ -3953,15 +3953,15 @@
         "wellness"
       ],
       "rating": null,
-      "currentRank": 1214,
+      "currentRank": 1311,
       "previousRank": 455,
       "rankChange": -1,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.193Z",
-      "updatedAt": "2026-12-30T02:56:44.774Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:57.053Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "banjo-banjo": {
       "id": "banjo-banjo",
@@ -3976,15 +3976,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1309,
+      "currentRank": 1119,
       "previousRank": 221,
       "rankChange": -230,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.174Z",
-      "updatedAt": "2026-12-30T02:04:26.069Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:31.969Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "handmade-handmade": {
       "id": "handmade-handmade",
@@ -3999,15 +3999,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 806,
+      "currentRank": 808,
       "previousRank": 793,
       "rankChange": 346,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.141Z",
-      "updatedAt": "2026-12-30T02:36:11.712Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:48.655Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vincent-vincent": {
       "id": "vincent-vincent",
@@ -4022,15 +4022,15 @@
         "food-and-drink"
       ],
       "rating": "88%",
-      "currentRank": 1051,
+      "currentRank": 1054,
       "previousRank": 440,
       "rankChange": 1,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.107Z",
-      "updatedAt": "2026-12-30T02:18:11.406Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:59.743Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "frame-frame": {
       "id": "frame-frame",
@@ -4045,15 +4045,15 @@
         "clothing"
       ],
       "rating": "88%",
-      "currentRank": 1078,
+      "currentRank": 1067,
       "previousRank": 436,
       "rankChange": 233,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.102Z",
-      "updatedAt": "2026-12-30T02:04:16.612Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:30.447Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sampo-sampo": {
       "id": "sampo-sampo",
@@ -4068,15 +4068,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 1111,
+      "currentRank": 1287,
       "previousRank": 206,
       "rankChange": 2,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.096Z",
-      "updatedAt": "2026-12-30T02:36:18.023Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:55.940Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nostalgia-nostalgia": {
       "id": "nostalgia-nostalgia",
@@ -4091,15 +4091,15 @@
         "clothing"
       ],
       "rating": "88%",
-      "currentRank": 1071,
+      "currentRank": 1070,
       "previousRank": 786,
       "rankChange": 354,
       "currentReviews": 16,
       "previousReviews": 16,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.067Z",
-      "updatedAt": "2026-12-30T02:04:16.297Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:30.605Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "amber-amber": {
       "id": "amber-amber",
@@ -4114,15 +4114,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1025,
+      "currentRank": 904,
       "previousRank": 192,
       "rankChange": -446,
       "currentReviews": 11,
       "previousReviews": 11,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.062Z",
-      "updatedAt": "2026-12-30T02:04:15.352Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:24.359Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "shark-shark": {
       "id": "shark-shark",
@@ -4160,15 +4160,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 347,
+      "currentRank": 344,
       "previousRank": 423,
       "rankChange": 3,
       "currentReviews": 18,
       "previousReviews": 18,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.041Z",
-      "updatedAt": "2026-12-30T02:03:51.582Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.942Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "drop-drop": {
       "id": "drop-drop",
@@ -4183,15 +4183,15 @@
         "bags"
       ],
       "rating": "95%",
-      "currentRank": 204,
+      "currentRank": 205,
       "previousRank": 157,
       "rankChange": -31,
       "currentReviews": 20,
       "previousReviews": 20,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.022Z",
-      "updatedAt": "2026-12-30T01:38:22.951Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:09.595Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "azzel-azzel": {
       "id": "azzel-azzel",
@@ -4206,15 +4206,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "94%",
-      "currentRank": 877,
+      "currentRank": 1026,
       "previousRank": 418,
       "rankChange": 5,
       "currentReviews": 18,
       "previousReviews": 18,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.011Z",
-      "updatedAt": "2026-12-30T02:36:12.967Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:51.921Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "iris-iris": {
       "id": "iris-iris",
@@ -4229,15 +4229,15 @@
         "bags"
       ],
       "rating": "100%",
-      "currentRank": 354,
+      "currentRank": 351,
       "previousRank": 625,
       "rankChange": -5,
       "currentReviews": 12,
       "previousReviews": 12,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:19.006Z",
-      "updatedAt": "2026-12-30T01:38:23.450Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:10.247Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "berlin-berlin": {
       "id": "berlin-berlin",
@@ -4252,15 +4252,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 113,
+      "currentRank": 108,
       "previousRank": 624,
       "rankChange": -216,
       "currentReviews": 26,
       "previousReviews": 26,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.995Z",
-      "updatedAt": "2026-12-30T02:03:39.165Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:58.149Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "emporium-emporium": {
       "id": "emporium-emporium",
@@ -4275,15 +4275,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 903,
+      "currentRank": 867,
       "previousRank": 185,
       "rankChange": 2,
       "currentReviews": 6,
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.991Z",
-      "updatedAt": "2026-12-30T02:18:08.803Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:55.913Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "strong-strong": {
       "id": "strong-strong",
@@ -4298,15 +4298,15 @@
         "shoes"
       ],
       "rating": "100%",
-      "currentRank": 269,
+      "currentRank": 338,
       "previousRank": 623,
       "rankChange": 442,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.975Z",
-      "updatedAt": "2026-12-30T02:46:42.446Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:42.493Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "space-space": {
       "id": "space-space",
@@ -4321,15 +4321,15 @@
         "shoes"
       ],
       "rating": "96%",
-      "currentRank": 293,
+      "currentRank": 323,
       "previousRank": 401,
       "rankChange": 4,
       "currentReviews": 23,
       "previousReviews": 23,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.867Z",
-      "updatedAt": "2026-12-30T02:46:42.282Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:42.032Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "san-francisco-san-francisco": {
       "id": "san-francisco-san-francisco",
@@ -4344,15 +4344,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 344,
+      "currentRank": 345,
       "previousRank": 151,
       "rankChange": -452,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.829Z",
-      "updatedAt": "2026-12-30T02:09:47.105Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:53.012Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "eclipse-eclipse": {
       "id": "eclipse-eclipse",
@@ -4367,15 +4367,15 @@
         "clothing"
       ],
       "rating": "91%",
-      "currentRank": 199,
+      "currentRank": 198,
       "previousRank": 609,
       "rankChange": 449,
       "currentReviews": 23,
       "previousReviews": 23,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.824Z",
-      "updatedAt": "2026-12-30T02:03:44.864Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:02.228Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "barcelona-barcelona": {
       "id": "barcelona-barcelona",
@@ -4390,15 +4390,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 282,
+      "currentRank": 357,
       "previousRank": 830,
       "rankChange": 77,
       "currentReviews": 18,
       "previousReviews": 18,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.773Z",
-      "updatedAt": "2026-12-30T01:47:23.089Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:10.164Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "whisk-whisk": {
       "id": "whisk-whisk",
@@ -4413,15 +4413,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 80,
+      "currentRank": 81,
       "previousRank": 159,
       "rankChange": 12,
       "currentReviews": 22,
       "previousReviews": 22,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.768Z",
-      "updatedAt": "2026-12-30T02:17:59.715Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:47.566Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "exhibit-exhibit": {
       "id": "exhibit-exhibit",
@@ -4436,15 +4436,15 @@
         "art"
       ],
       "rating": "100%",
-      "currentRank": 257,
+      "currentRank": 256,
       "previousRank": 180,
       "rankChange": -224,
       "currentReviews": 18,
       "previousReviews": 18,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.752Z",
-      "updatedAt": "2026-12-30T01:32:21.882Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:36:21.482Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "borders-borders": {
       "id": "borders-borders",
@@ -4459,15 +4459,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 250,
+      "currentRank": 251,
       "previousRank": 152,
       "rankChange": -678,
       "currentReviews": 18,
       "previousReviews": 18,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.734Z",
-      "updatedAt": "2026-12-30T02:03:47.185Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.512Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "futurer-futurer": {
       "id": "futurer-futurer",
@@ -4482,15 +4482,15 @@
         "electronics"
       ],
       "rating": "93%",
-      "currentRank": 181,
+      "currentRank": 179,
       "previousRank": 392,
       "rankChange": 236,
       "currentReviews": 57,
       "previousReviews": 57,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.722Z",
-      "updatedAt": "2026-12-30T02:09:43.768Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.995Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "meka-meka": {
       "id": "meka-meka",
@@ -4505,15 +4505,15 @@
         "auto"
       ],
       "rating": "89%",
-      "currentRank": 740,
+      "currentRank": 330,
       "previousRank": 744,
       "rankChange": 603,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.696Z",
-      "updatedAt": "2026-12-30T01:33:55.086Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:37:47.896Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vivid-vivid": {
       "id": "vivid-vivid",
@@ -4528,15 +4528,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "96%",
-      "currentRank": 45,
+      "currentRank": 42,
       "previousRank": 136,
       "rankChange": -457,
       "currentReviews": 90,
       "previousReviews": 90,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.649Z",
-      "updatedAt": "2026-12-30T02:36:00.072Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:37.919Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "modular-modular": {
       "id": "modular-modular",
@@ -4551,15 +4551,15 @@
         "food-and-drink"
       ],
       "rating": "96%",
-      "currentRank": 91,
+      "currentRank": 87,
       "previousRank": 558,
       "rankChange": 453,
       "currentReviews": 225,
       "previousReviews": 225,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.643Z",
-      "updatedAt": "2026-12-30T02:17:59.870Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:47.251Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "agile-agile": {
       "id": "agile-agile",
@@ -4574,15 +4574,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 142,
+      "currentRank": 189,
       "previousRank": 368,
       "rankChange": 2,
       "currentReviews": 33,
       "previousReviews": 33,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.622Z",
-      "updatedAt": "2026-12-30T02:03:43.695Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:01.284Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "electro-electro": {
       "id": "electro-electro",
@@ -4597,15 +4597,15 @@
         "electronics"
       ],
       "rating": "99%",
-      "currentRank": 79,
+      "currentRank": 98,
       "previousRank": 719,
       "rankChange": 383,
       "currentReviews": 91,
       "previousReviews": 91,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.617Z",
-      "updatedAt": "2026-12-30T02:09:42.510Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:49.910Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "avenue-avenue": {
       "id": "avenue-avenue",
@@ -4620,15 +4620,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 177,
+      "currentRank": 176,
       "previousRank": 363,
       "rankChange": 3,
       "currentReviews": 257,
       "previousReviews": 257,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.602Z",
-      "updatedAt": "2026-12-30T02:03:43.213Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.687Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "showtime-showtime": {
       "id": "showtime-showtime",
@@ -4643,15 +4643,15 @@
         "home"
       ],
       "rating": "98%",
-      "currentRank": 125,
+      "currentRank": 184,
       "previousRank": 122,
       "rankChange": -235,
       "currentReviews": 296,
       "previousReviews": 296,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.591Z",
-      "updatedAt": "2026-12-30T02:28:22.983Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:35.188Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "district-district": {
       "id": "district-district",
@@ -4666,15 +4666,15 @@
         "clothing"
       ],
       "rating": "99%",
-      "currentRank": 96,
+      "currentRank": 92,
       "previousRank": 124,
       "rankChange": -460,
       "currentReviews": 704,
       "previousReviews": 704,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.578Z",
-      "updatedAt": "2026-12-30T02:03:38.175Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.354Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "retina-retina": {
       "id": "retina-retina",
@@ -4689,15 +4689,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 131,
+      "currentRank": 114,
       "previousRank": 357,
       "rankChange": -223,
       "currentReviews": 295,
       "previousReviews": 295,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.572Z",
-      "updatedAt": "2026-12-30T02:03:39.475Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:59.237Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "expression-expression": {
       "id": "expression-expression",
@@ -4712,15 +4712,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "90%",
-      "currentRank": 162,
+      "currentRank": 163,
       "previousRank": 737,
       "rankChange": 381,
       "currentReviews": 71,
       "previousReviews": 71,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.567Z",
-      "updatedAt": "2026-12-30T02:36:02.471Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:39.317Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "igloo-igloo": {
       "id": "igloo-igloo",
@@ -4735,15 +4735,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 137,
+      "currentRank": 134,
       "previousRank": 347,
       "rankChange": -1,
       "currentReviews": 47,
       "previousReviews": 47,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.527Z",
-      "updatedAt": "2026-12-30T02:51:27.340Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:31.422Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "desert-desert": {
       "id": "desert-desert",
@@ -4758,15 +4758,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 62,
+      "currentRank": 61,
       "previousRank": 592,
       "rankChange": 450,
       "currentReviews": 23,
       "previousReviews": 23,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.504Z",
-      "updatedAt": "2026-12-30T02:03:34.662Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:55.094Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "charge-charge": {
       "id": "charge-charge",
@@ -4781,15 +4781,15 @@
         "electronics"
       ],
       "rating": "98%",
-      "currentRank": 83,
+      "currentRank": 75,
       "previousRank": 548,
       "rankChange": 455,
       "currentReviews": 64,
       "previousReviews": 64,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.480Z",
-      "updatedAt": "2026-12-30T02:09:42.190Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:49.450Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pursuit-pursuit": {
       "id": "pursuit-pursuit",
@@ -4804,15 +4804,15 @@
         "sports"
       ],
       "rating": "98%",
-      "currentRank": 117,
+      "currentRank": 101,
       "previousRank": 98,
       "rankChange": -1,
       "currentReviews": 62,
       "previousReviews": 62,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.435Z",
-      "updatedAt": "2026-12-30T02:51:26.860Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:31.265Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lorenza-lorenza": {
       "id": "lorenza-lorenza",
@@ -4827,15 +4827,15 @@
         "clothing"
       ],
       "rating": "89%",
-      "currentRank": 270,
+      "currentRank": 267,
       "previousRank": 546,
       "rankChange": 448,
       "currentReviews": 65,
       "previousReviews": 65,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.404Z",
-      "updatedAt": "2026-12-30T02:03:47.503Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.635Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "maranello-maranello": {
       "id": "maranello-maranello",
@@ -4850,15 +4850,15 @@
         "auto"
       ],
       "rating": "100%",
-      "currentRank": 61,
+      "currentRank": 58,
       "previousRank": 544,
       "rankChange": 457,
       "currentReviews": 31,
       "previousReviews": 31,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.392Z",
-      "updatedAt": "2026-12-30T01:33:54.451Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:37:47.261Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "area-area": {
       "id": "area-area",
@@ -4873,15 +4873,15 @@
         "clothing"
       ],
       "rating": "85%",
-      "currentRank": 335,
+      "currentRank": 327,
       "previousRank": 716,
       "rankChange": 395,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.379Z",
-      "updatedAt": "2026-12-30T02:03:50.242Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.167Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "emerge-emerge": {
       "id": "emerge-emerge",
@@ -4896,15 +4896,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 200,
+      "currentRank": 225,
       "previousRank": 76,
       "rankChange": -732,
       "currentReviews": 62,
       "previousReviews": 62,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.358Z",
-      "updatedAt": "2026-12-30T02:03:45.910Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:02.538Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "kingdom-kingdom": {
       "id": "kingdom-kingdom",
@@ -4919,15 +4919,15 @@
         "office"
       ],
       "rating": "97%",
-      "currentRank": 144,
+      "currentRank": 141,
       "previousRank": 86,
       "rankChange": -455,
       "currentReviews": 210,
       "previousReviews": 210,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.349Z",
-      "updatedAt": "2026-12-30T02:40:18.305Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:42:58.777Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "paris-paris": {
       "id": "paris-paris",
@@ -4949,8 +4949,8 @@
       "previousReviews": 29,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.310Z",
-      "updatedAt": "2026-12-30T02:03:46.711Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.016Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "cornerstone-cornerstone": {
       "id": "cornerstone-cornerstone",
@@ -4965,15 +4965,15 @@
         "home"
       ],
       "rating": "90%",
-      "currentRank": 64,
+      "currentRank": 66,
       "previousRank": 316,
       "rankChange": -215,
       "currentReviews": 50,
       "previousReviews": 50,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.296Z",
-      "updatedAt": "2026-12-30T02:28:20.446Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:32.754Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pinnacle-pinnacle": {
       "id": "pinnacle-pinnacle",
@@ -4988,15 +4988,15 @@
         "home"
       ],
       "rating": "86%",
-      "currentRank": 247,
+      "currentRank": 250,
       "previousRank": 522,
       "rankChange": 454,
       "currentReviews": 37,
       "previousReviews": 37,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.227Z",
-      "updatedAt": "2026-12-30T02:28:23.928Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:38.044Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "honey-honey": {
       "id": "honey-honey",
@@ -5011,15 +5011,15 @@
         "pets"
       ],
       "rating": "94%",
-      "currentRank": 82,
+      "currentRank": 85,
       "previousRank": 61,
       "rankChange": -637,
       "currentReviews": 51,
       "previousReviews": 51,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.203Z",
-      "updatedAt": "2026-12-30T02:43:02.617Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:45:52.782Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "maker-maker": {
       "id": "maker-maker",
@@ -5034,15 +5034,15 @@
         "food-and-drink"
       ],
       "rating": "93%",
-      "currentRank": 330,
+      "currentRank": 319,
       "previousRank": 514,
       "rankChange": 0,
       "currentReviews": 96,
       "previousReviews": 96,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.178Z",
-      "updatedAt": "2026-12-30T02:18:02.085Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:50.231Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "next-next": {
       "id": "next-next",
@@ -5057,15 +5057,15 @@
         "home"
       ],
       "rating": "96%",
-      "currentRank": 109,
+      "currentRank": 102,
       "previousRank": 503,
       "rankChange": 456,
       "currentReviews": 95,
       "previousReviews": 95,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.157Z",
-      "updatedAt": "2026-12-30T02:28:21.096Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:34.035Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "editions-editions": {
       "id": "editions-editions",
@@ -5080,15 +5080,15 @@
         "food-and-drink"
       ],
       "rating": "91%",
-      "currentRank": 78,
+      "currentRank": 74,
       "previousRank": 42,
       "rankChange": -235,
       "currentReviews": 94,
       "previousReviews": 94,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.107Z",
-      "updatedAt": "2026-12-30T02:17:59.559Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:47.098Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "baseline-baseline": {
       "id": "baseline-baseline",
@@ -5103,15 +5103,15 @@
         "shoes"
       ],
       "rating": "99%",
-      "currentRank": 52,
+      "currentRank": 51,
       "previousRank": 684,
       "rankChange": 185,
       "currentReviews": 96,
       "previousReviews": 96,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.103Z",
-      "updatedAt": "2026-12-30T02:46:41.147Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:41.264Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stretch-stretch": {
       "id": "stretch-stretch",
@@ -5126,15 +5126,15 @@
         "beauty"
       ],
       "rating": "88%",
-      "currentRank": 46,
+      "currentRank": 43,
       "previousRank": 276,
       "rankChange": 237,
       "currentReviews": 43,
       "previousReviews": 43,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.088Z",
-      "updatedAt": "2026-12-30T01:47:16.803Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.451Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "luxe-luxe": {
       "id": "luxe-luxe",
@@ -5149,15 +5149,15 @@
         "beauty"
       ],
       "rating": "100%",
-      "currentRank": 54,
+      "currentRank": 44,
       "previousRank": 494,
       "rankChange": -1,
       "currentReviews": 71,
       "previousReviews": 71,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.078Z",
-      "updatedAt": "2026-12-30T01:47:16.968Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.624Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "cello-cello": {
       "id": "cello-cello",
@@ -5172,15 +5172,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 102,
+      "currentRank": 99,
       "previousRank": 270,
       "rankChange": -221,
       "currentReviews": 80,
       "previousReviews": 80,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.073Z",
-      "updatedAt": "2026-12-30T02:09:42.666Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:49.757Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "impact-impact": {
       "id": "impact-impact",
@@ -5195,15 +5195,15 @@
         "electronics"
       ],
       "rating": "85%",
-      "currentRank": 24,
+      "currentRank": 20,
       "previousRank": 271,
       "rankChange": 236,
       "currentReviews": 202,
       "previousReviews": 202,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.063Z",
-      "updatedAt": "2026-12-30T02:09:40.123Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.277Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "release-release": {
       "id": "release-release",
@@ -5218,15 +5218,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 36,
+      "currentRank": 33,
       "previousRank": 267,
       "rankChange": -221,
       "currentReviews": 118,
       "previousReviews": 118,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.041Z",
-      "updatedAt": "2026-12-30T02:03:32.838Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.406Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "be-yours-be-yours": {
       "id": "be-yours-be-yours",
@@ -5241,15 +5241,15 @@
         "beauty"
       ],
       "rating": "98%",
-      "currentRank": 20,
+      "currentRank": 17,
       "previousRank": 27,
       "rankChange": -234,
       "currentReviews": 707,
       "previousReviews": 707,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:18.021Z",
-      "updatedAt": "2026-12-30T01:47:16.484Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:05.937Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "shapes-shapes": {
       "id": "shapes-shapes",
@@ -5264,15 +5264,15 @@
         "food-and-drink"
       ],
       "rating": "99%",
-      "currentRank": 41,
+      "currentRank": 36,
       "previousRank": 667,
       "rankChange": 645,
       "currentReviews": 87,
       "previousReviews": 87,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.982Z",
-      "updatedAt": "2026-12-30T02:17:59.084Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:46.643Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "focal-focal": {
       "id": "focal-focal",
@@ -5287,15 +5287,15 @@
         "electronics"
       ],
       "rating": "93%",
-      "currentRank": 17,
+      "currentRank": 16,
       "previousRank": 259,
       "rankChange": 7,
       "currentReviews": 336,
       "previousReviews": 336,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.961Z",
-      "updatedAt": "2026-12-30T02:09:39.954Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.013Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "ignite-ignite": {
       "id": "ignite-ignite",
@@ -5310,15 +5310,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 25,
+      "currentRank": 21,
       "previousRank": 19,
       "rankChange": -744,
       "currentReviews": 116,
       "previousReviews": 116,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.942Z",
-      "updatedAt": "2026-12-30T02:09:40.287Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.531Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "motion-motion": {
       "id": "motion-motion",
@@ -5333,15 +5333,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 42,
+      "currentRank": 41,
       "previousRank": 250,
       "rankChange": -225,
       "currentReviews": 558,
       "previousReviews": 558,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.924Z",
-      "updatedAt": "2026-12-30T02:03:33.308Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.726Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "prestige-prestige": {
       "id": "prestige-prestige",
@@ -5363,8 +5363,8 @@
       "previousReviews": 880,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.918Z",
-      "updatedAt": "2026-12-30T01:38:22.132Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:08.797Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zora-zora": {
       "id": "zora-zora",
@@ -5379,15 +5379,15 @@
         "entertainment"
       ],
       "rating": "100%",
-      "currentRank": 1262,
+      "currentRank": 1382,
       "previousRank": 237,
       "rankChange": 0,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.836Z",
-      "updatedAt": "2026-12-30T02:11:10.004Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:13:12.937Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "zero-zero": {
       "id": "zero-zero",
@@ -5402,15 +5402,15 @@
         "shoes"
       ],
       "rating": "100%",
-      "currentRank": 761,
+      "currentRank": 816,
       "previousRank": 462,
       "rankChange": 0,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.832Z",
-      "updatedAt": "2026-12-30T02:46:45.207Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:45.524Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "chord-chord": {
       "id": "chord-chord",
@@ -5425,15 +5425,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1331,
+      "currentRank": 1290,
       "previousRank": 230,
       "rankChange": -229,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.773Z",
-      "updatedAt": "2026-12-30T02:04:26.697Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:36.239Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "master-master": {
       "id": "master-master",
@@ -5448,15 +5448,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 1096,
+      "currentRank": 1103,
       "previousRank": 231,
       "rankChange": 0,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.758Z",
-      "updatedAt": "2026-12-30T02:04:17.095Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:31.254Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "bespoke-bespoke": {
       "id": "bespoke-bespoke",
@@ -5471,15 +5471,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 742,
+      "currentRank": 746,
       "previousRank": 230,
       "rankChange": 0,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.739Z",
-      "updatedAt": "2026-12-30T02:04:04.267Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.429Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "aisle-aisle": {
       "id": "aisle-aisle",
@@ -5494,15 +5494,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 273,
+      "currentRank": 268,
       "previousRank": 227,
       "rankChange": 0,
       "currentReviews": 6,
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.734Z",
-      "updatedAt": "2026-12-30T02:18:01.138Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:49.308Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "murmel-murmel": {
       "id": "murmel-murmel",
@@ -5517,15 +5517,15 @@
         "kids"
       ],
       "rating": "100%",
-      "currentRank": 1191,
+      "currentRank": 1202,
       "previousRank": 226,
       "rankChange": -2,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.728Z",
-      "updatedAt": "2026-12-30T02:38:59.574Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:38.913Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "redefine-redefine": {
       "id": "redefine-redefine",
@@ -5540,15 +5540,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 946,
+      "currentRank": 1033,
       "previousRank": 653,
       "rankChange": 199,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.722Z",
-      "updatedAt": "2026-12-30T02:28:37.688Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:50.083Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lumin-lumin": {
       "id": "lumin-lumin",
@@ -5563,15 +5563,15 @@
         "art"
       ],
       "rating": "100%",
-      "currentRank": 1205,
+      "currentRank": 1148,
       "previousRank": 225,
       "rankChange": 0,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.715Z",
-      "updatedAt": "2026-12-30T01:32:35.152Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:36:28.471Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nexa-nexa": {
       "id": "nexa-nexa",
@@ -5586,15 +5586,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 1230,
+      "currentRank": 1120,
       "previousRank": 224,
       "rankChange": 0,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.709Z",
-      "updatedAt": "2026-12-30T02:51:37.728Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:41.647Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "modules-modules": {
       "id": "modules-modules",
@@ -5609,15 +5609,15 @@
         "electronics"
       ],
       "rating": null,
-      "currentRank": 1154,
+      "currentRank": 1176,
       "previousRank": 453,
       "rankChange": 0,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.704Z",
-      "updatedAt": "2026-12-30T02:09:54.222Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:58.882Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "elixira-elixira": {
       "id": "elixira-elixira",
@@ -5632,15 +5632,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 240,
+      "currentRank": 187,
       "previousRank": 223,
       "rankChange": 0,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.699Z",
-      "updatedAt": "2026-12-30T02:09:44.109Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:51.149Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "tokyo-tokyo": {
       "id": "tokyo-tokyo",
@@ -5655,15 +5655,15 @@
         "hardware"
       ],
       "rating": "100%",
-      "currentRank": 779,
+      "currentRank": 781,
       "previousRank": 651,
       "rankChange": 199,
       "currentReviews": 6,
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.694Z",
-      "updatedAt": "2026-12-30T02:21:05.832Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:23:05.524Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stylescape-stylescape": {
       "id": "stylescape-stylescape",
@@ -5678,15 +5678,15 @@
         "bags"
       ],
       "rating": "100%",
-      "currentRank": 352,
+      "currentRank": 353,
       "previousRank": 452,
       "rankChange": 232,
       "currentReviews": 5,
       "previousReviews": 5,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.688Z",
-      "updatedAt": "2026-12-30T01:38:23.606Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:10.081Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "etheryx-etheryx": {
       "id": "etheryx-etheryx",
@@ -5701,15 +5701,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 261,
+      "currentRank": 259,
       "previousRank": 219,
       "rankChange": 1,
       "currentReviews": 9,
       "previousReviews": 9,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.644Z",
-      "updatedAt": "2026-12-30T02:03:47.343Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.666Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "elysian-elysian": {
       "id": "elysian-elysian",
@@ -5724,15 +5724,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "50%",
-      "currentRank": 1098,
+      "currentRank": 1062,
       "previousRank": 218,
       "rankChange": -230,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.639Z",
-      "updatedAt": "2026-12-30T02:36:17.867Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:52.852Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "aesthetic-aesthetic": {
       "id": "aesthetic-aesthetic",
@@ -5747,15 +5747,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 599,
+      "currentRank": 416,
       "previousRank": 792,
       "rankChange": -1,
       "currentReviews": 7,
       "previousReviews": 7,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.628Z",
-      "updatedAt": "2026-12-30T02:28:27.770Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:39.158Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "creator-creator": {
       "id": "creator-creator",
@@ -5770,15 +5770,15 @@
         "entertainment"
       ],
       "rating": "100%",
-      "currentRank": 1117,
+      "currentRank": 1162,
       "previousRank": 213,
       "rankChange": -232,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.621Z",
-      "updatedAt": "2026-12-30T02:11:09.695Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:13:12.327Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "erickson-erickson": {
       "id": "erickson-erickson",
@@ -5793,15 +5793,15 @@
         "garden"
       ],
       "rating": "50%",
-      "currentRank": 1251,
+      "currentRank": 1132,
       "previousRank": 443,
       "rankChange": 234,
       "currentReviews": 4,
       "previousReviews": 4,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.576Z",
-      "updatedAt": "2026-12-30T02:20:06.933Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:22:01.342Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "sydney-sydney": {
       "id": "sydney-sydney",
@@ -5816,15 +5816,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "79%",
-      "currentRank": 1081,
+      "currentRank": 1089,
       "previousRank": 643,
       "rankChange": -3,
       "currentReviews": 14,
       "previousReviews": 14,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.561Z",
-      "updatedAt": "2026-12-30T02:36:16.658Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:53.479Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "retro-retro": {
       "id": "retro-retro",
@@ -5839,15 +5839,15 @@
         "clothing"
       ],
       "rating": "89%",
-      "currentRank": 336,
+      "currentRank": 328,
       "previousRank": 432,
       "rankChange": -2,
       "currentReviews": 19,
       "previousReviews": 19,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.522Z",
-      "updatedAt": "2026-12-30T02:03:50.423Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:07.322Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "noire-noire": {
       "id": "noire-noire",
@@ -5862,15 +5862,15 @@
         "pets"
       ],
       "rating": "100%",
-      "currentRank": 265,
+      "currentRank": 262,
       "previousRank": 782,
       "rankChange": 146,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.498Z",
-      "updatedAt": "2026-12-30T02:43:03.584Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:45:53.569Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "relax-relax": {
       "id": "relax-relax",
@@ -5885,15 +5885,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 104,
+      "currentRank": 103,
       "previousRank": 427,
       "rankChange": 5,
       "currentReviews": 28,
       "previousReviews": 28,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.492Z",
-      "updatedAt": "2026-12-30T02:28:21.254Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:33.724Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "creative-creative": {
       "id": "creative-creative",
@@ -5908,15 +5908,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 51,
+      "currentRank": 48,
       "previousRank": 189,
       "rankChange": -445,
       "currentReviews": 20,
       "previousReviews": 20,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.475Z",
-      "updatedAt": "2026-12-30T02:03:33.786Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.219Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "tailor-tailor": {
       "id": "tailor-tailor",
@@ -5931,15 +5931,15 @@
         "clothing"
       ],
       "rating": "92%",
-      "currentRank": 359,
+      "currentRank": 358,
       "previousRank": 420,
       "rankChange": 231,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.467Z",
-      "updatedAt": "2026-12-30T02:03:52.510Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:08.722Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mode-mode": {
       "id": "mode-mode",
@@ -5954,15 +5954,15 @@
         "electronics"
       ],
       "rating": "92%",
-      "currentRank": 356,
+      "currentRank": 352,
       "previousRank": 629,
       "rankChange": 212,
       "currentReviews": 13,
       "previousReviews": 13,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.457Z",
-      "updatedAt": "2026-12-30T02:09:47.376Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:53.775Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "shine-shine": {
       "id": "shine-shine",
@@ -5977,15 +5977,15 @@
         "wellness"
       ],
       "rating": "96%",
-      "currentRank": 93,
+      "currentRank": 100,
       "previousRank": 599,
       "rankChange": 453,
       "currentReviews": 25,
       "previousReviews": 25,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.426Z",
-      "updatedAt": "2026-12-30T02:56:38.594Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:49.523Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "monk-monk": {
       "id": "monk-monk",
@@ -6000,15 +6000,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 98,
+      "currentRank": 95,
       "previousRank": 182,
       "rankChange": -225,
       "currentReviews": 27,
       "previousReviews": 27,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.421Z",
-      "updatedAt": "2026-12-30T02:09:42.353Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.068Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "distinctive-distinctive": {
       "id": "distinctive-distinctive",
@@ -6023,15 +6023,15 @@
         "clothing"
       ],
       "rating": "92%",
-      "currentRank": 190,
+      "currentRank": 192,
       "previousRank": 777,
       "rankChange": 388,
       "currentReviews": 38,
       "previousReviews": 38,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.410Z",
-      "updatedAt": "2026-12-30T02:03:44.555Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:01.761Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "purely-purely": {
       "id": "purely-purely",
@@ -6092,15 +6092,15 @@
         "home"
       ],
       "rating": "95%",
-      "currentRank": 350,
+      "currentRank": 347,
       "previousRank": 612,
       "rankChange": -223,
       "currentReviews": 19,
       "previousReviews": 19,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.337Z",
-      "updatedAt": "2026-12-30T02:28:25.055Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:38.199Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nova-nova": {
       "id": "nova-nova",
@@ -6115,15 +6115,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 1046,
+      "currentRank": 765,
       "previousRank": 163,
       "rankChange": 2,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.327Z",
-      "updatedAt": "2026-12-30T02:51:36.140Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:37.942Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "infinity-infinity": {
       "id": "infinity-infinity",
@@ -6138,15 +6138,15 @@
         "electronics"
       ],
       "rating": "67%",
-      "currentRank": 804,
+      "currentRank": 807,
       "previousRank": 161,
       "rankChange": -232,
       "currentReviews": 6,
       "previousReviews": 6,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.317Z",
-      "updatedAt": "2026-12-30T02:09:51.459Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:56.087Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "volume-volume": {
       "id": "volume-volume",
@@ -6161,15 +6161,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 43,
+      "currentRank": 40,
       "previousRank": 158,
       "rankChange": -263,
       "currentReviews": 32,
       "previousReviews": 32,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.272Z",
-      "updatedAt": "2026-12-30T02:03:33.152Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.890Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "multi-multi": {
       "id": "multi-multi",
@@ -6184,15 +6184,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 196,
+      "currentRank": 197,
       "previousRank": 393,
       "rankChange": 200,
       "currentReviews": 20,
       "previousReviews": 20,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.246Z",
-      "updatedAt": "2026-12-30T02:09:44.834Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:51.768Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "divine-divine": {
       "id": "divine-divine",
@@ -6207,15 +6207,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 279,
+      "currentRank": 272,
       "previousRank": 146,
       "rankChange": 1,
       "currentReviews": 19,
       "previousReviews": 19,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.230Z",
-      "updatedAt": "2026-12-30T02:03:47.968Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:05.445Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mojave-mojave": {
       "id": "mojave-mojave",
@@ -6230,15 +6230,15 @@
         "clothing"
       ],
       "rating": "86%",
-      "currentRank": 353,
+      "currentRank": 356,
       "previousRank": 589,
       "rankChange": -5,
       "currentReviews": 29,
       "previousReviews": 29,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.156Z",
-      "updatedAt": "2026-12-30T02:03:52.356Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:08.246Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "kidu-kidu": {
       "id": "kidu-kidu",
@@ -6253,15 +6253,15 @@
         "kids"
       ],
       "rating": "100%",
-      "currentRank": 209,
+      "currentRank": 237,
       "previousRank": 366,
       "rankChange": 3,
       "currentReviews": 26,
       "previousReviews": 26,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.122Z",
-      "updatedAt": "2026-12-30T02:38:55.120Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:34.586Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "mono-mono": {
       "id": "mono-mono",
@@ -6276,15 +6276,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 97,
+      "currentRank": 93,
       "previousRank": 585,
       "rankChange": 454,
       "currentReviews": 119,
       "previousReviews": 119,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.116Z",
-      "updatedAt": "2026-12-30T02:03:38.511Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.842Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "marble-marble": {
       "id": "marble-marble",
@@ -6299,15 +6299,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 139,
+      "currentRank": 147,
       "previousRank": 353,
       "rankChange": 235,
       "currentReviews": 34,
       "previousReviews": 34,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.054Z",
-      "updatedAt": "2026-12-30T02:03:42.425Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:00.178Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "viola-viola": {
       "id": "viola-viola",
@@ -6322,15 +6322,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 188,
+      "currentRank": 190,
       "previousRank": 728,
       "rankChange": 8,
       "currentReviews": 96,
       "previousReviews": 96,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:17.029Z",
-      "updatedAt": "2026-12-30T02:03:43.858Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:01.602Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "unicorn-unicorn": {
       "id": "unicorn-unicorn",
@@ -6345,15 +6345,15 @@
         "home"
       ],
       "rating": "64%",
-      "currentRank": 745,
+      "currentRank": 789,
       "previousRank": 562,
       "rankChange": -166,
       "currentReviews": 22,
       "previousReviews": 22,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.992Z",
-      "updatedAt": "2026-12-30T02:28:33.567Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:45.911Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "nordic-nordic": {
       "id": "nordic-nordic",
@@ -6368,15 +6368,15 @@
         "home"
       ],
       "rating": "100%",
-      "currentRank": 94,
+      "currentRank": 107,
       "previousRank": 561,
       "rankChange": -257,
       "currentReviews": 28,
       "previousReviews": 28,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.987Z",
-      "updatedAt": "2026-12-30T02:28:21.423Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:34.861Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "boost-boost": {
       "id": "boost-boost",
@@ -6391,15 +6391,15 @@
         "toys"
       ],
       "rating": "87%",
-      "currentRank": 245,
+      "currentRank": 241,
       "previousRank": 559,
       "rankChange": 237,
       "currentReviews": 83,
       "previousReviews": 83,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.983Z",
-      "updatedAt": "2026-12-30T02:53:25.062Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:56:31.096Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "testament-testament": {
       "id": "testament-testament",
@@ -6414,15 +6414,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 84,
+      "currentRank": 76,
       "previousRank": 563,
       "rankChange": -168,
       "currentReviews": 400,
       "previousReviews": 400,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.940Z",
-      "updatedAt": "2026-12-30T02:03:36.511Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:56.560Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "fashionopolism-fashionopolism": {
       "id": "fashionopolism-fashionopolism",
@@ -6437,15 +6437,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 89,
+      "currentRank": 83,
       "previousRank": 93,
       "rankChange": -235,
       "currentReviews": 252,
       "previousReviews": 252,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.930Z",
-      "updatedAt": "2026-12-30T02:03:36.788Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:56.082Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "monaco-monaco": {
       "id": "monaco-monaco",
@@ -6467,8 +6467,8 @@
       "previousReviews": 35,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.924Z",
-      "updatedAt": "2026-12-30T02:03:40.526Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:59.083Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "avante-avante": {
       "id": "avante-avante",
@@ -6483,15 +6483,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 34,
+      "currentRank": 31,
       "previousRank": 556,
       "rankChange": 452,
       "currentReviews": 128,
-      "previousReviews": 127,
-      "reviewsChange": 1,
+      "previousReviews": 128,
+      "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.897Z",
-      "updatedAt": "2026-12-30T02:03:32.682Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.248Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "highlight-highlight": {
       "id": "highlight-highlight",
@@ -6506,15 +6506,15 @@
         "clothing"
       ],
       "rating": "96%",
-      "currentRank": 101,
+      "currentRank": 106,
       "previousRank": 96,
       "rankChange": -456,
       "currentReviews": 50,
       "previousReviews": 50,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.879Z",
-      "updatedAt": "2026-12-30T02:03:39.005Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.534Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "split-split": {
       "id": "split-split",
@@ -6529,15 +6529,15 @@
         "clothing"
       ],
       "rating": "98%",
-      "currentRank": 141,
+      "currentRank": 136,
       "previousRank": 545,
       "rankChange": 216,
       "currentReviews": 244,
       "previousReviews": 244,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.866Z",
-      "updatedAt": "2026-12-30T02:03:41.721Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:59.553Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "digital-digital": {
       "id": "digital-digital",
@@ -6552,15 +6552,15 @@
         "electronics"
       ],
       "rating": "90%",
-      "currentRank": 258,
+      "currentRank": 245,
       "previousRank": 538,
       "rankChange": 224,
       "currentReviews": 39,
       "previousReviews": 39,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.839Z",
-      "updatedAt": "2026-12-30T02:09:45.807Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:52.543Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "icon-icon": {
       "id": "icon-icon",
@@ -6575,15 +6575,15 @@
         "clothing"
       ],
       "rating": "94%",
-      "currentRank": 92,
+      "currentRank": 86,
       "previousRank": 318,
       "rankChange": 2,
       "currentReviews": 371,
       "previousReviews": 371,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.811Z",
-      "updatedAt": "2026-12-30T02:03:37.254Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.197Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "motto-motto": {
       "id": "motto-motto",
@@ -6598,15 +6598,15 @@
         "electronics"
       ],
       "rating": "93%",
-      "currentRank": 143,
+      "currentRank": 149,
       "previousRank": 707,
       "rankChange": -100,
       "currentReviews": 27,
       "previousReviews": 27,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.792Z",
-      "updatedAt": "2026-12-30T02:09:43.608Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:51.614Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "essence-essence": {
       "id": "essence-essence",
@@ -6621,15 +6621,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 248,
+      "currentRank": 252,
       "previousRank": 72,
       "rankChange": 1,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.785Z",
-      "updatedAt": "2026-12-30T02:51:28.133Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:32.529Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "combine-combine": {
       "id": "combine-combine",
@@ -6644,15 +6644,15 @@
         "home"
       ],
       "rating": "90%",
-      "currentRank": 74,
+      "currentRank": 68,
       "previousRank": 314,
       "rankChange": 237,
       "currentReviews": 52,
       "previousReviews": 52,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.777Z",
-      "updatedAt": "2026-12-30T02:28:20.601Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:33.065Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "streamline-streamline": {
       "id": "streamline-streamline",
@@ -6667,15 +6667,15 @@
         "clothing"
       ],
       "rating": "95%",
-      "currentRank": 88,
+      "currentRank": 89,
       "previousRank": 82,
       "rankChange": -292,
       "currentReviews": 336,
       "previousReviews": 336,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.747Z",
-      "updatedAt": "2026-12-30T02:03:37.564Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.036Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "foodie-foodie": {
       "id": "foodie-foodie",
@@ -6690,15 +6690,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 99,
+      "currentRank": 94,
       "previousRank": 701,
       "rankChange": 634,
       "currentReviews": 24,
       "previousReviews": 24,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.726Z",
-      "updatedAt": "2026-12-30T02:18:00.026Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:47.969Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "flux-flux": {
       "id": "flux-flux",
@@ -6713,15 +6713,15 @@
         "wellness"
       ],
       "rating": "100%",
-      "currentRank": 56,
+      "currentRank": 54,
       "previousRank": 519,
       "rankChange": 221,
       "currentReviews": 41,
       "previousReviews": 41,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.692Z",
-      "updatedAt": "2026-12-30T02:56:38.443Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:49.362Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "envy-envy": {
       "id": "envy-envy",
@@ -6736,15 +6736,15 @@
         "clothing"
       ],
       "rating": "91%",
-      "currentRank": 103,
+      "currentRank": 110,
       "previousRank": 295,
       "rankChange": -504,
       "currentReviews": 278,
       "previousReviews": 278,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.664Z",
-      "updatedAt": "2026-12-30T02:03:39.320Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:57.996Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "showcase-showcase": {
       "id": "showcase-showcase",
@@ -6759,15 +6759,15 @@
         "bags"
       ],
       "rating": "96%",
-      "currentRank": 76,
+      "currentRank": 73,
       "previousRank": 299,
       "rankChange": -219,
       "currentReviews": 147,
       "previousReviews": 147,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.658Z",
-      "updatedAt": "2026-12-30T01:38:22.484Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:09.126Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "flawless-flawless": {
       "id": "flawless-flawless",
@@ -6782,15 +6782,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 55,
+      "currentRank": 56,
       "previousRank": 515,
       "rankChange": 455,
       "currentReviews": 49,
       "previousReviews": 49,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.651Z",
-      "updatedAt": "2026-12-30T02:36:00.340Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:38.076Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "yuva-yuva": {
       "id": "yuva-yuva",
@@ -6805,15 +6805,15 @@
         "electronics"
       ],
       "rating": "95%",
-      "currentRank": 68,
+      "currentRank": 69,
       "previousRank": 699,
       "rankChange": -104,
       "currentReviews": 139,
       "previousReviews": 139,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.644Z",
-      "updatedAt": "2026-12-30T02:09:41.999Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:49.297Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "ultra-ultra": {
       "id": "ultra-ultra",
@@ -6828,15 +6828,15 @@
         "electronics"
       ],
       "rating": "94%",
-      "currentRank": 44,
+      "currentRank": 46,
       "previousRank": 291,
       "rankChange": 239,
       "currentReviews": 34,
       "previousReviews": 34,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.629Z",
-      "updatedAt": "2026-12-30T02:09:41.642Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:49.142Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "boutique-boutique": {
       "id": "boutique-boutique",
@@ -6851,15 +6851,15 @@
         "clothing"
       ],
       "rating": "100%",
-      "currentRank": 650,
+      "currentRank": 381,
       "previousRank": 55,
       "rankChange": -234,
       "currentReviews": 24,
       "previousReviews": 24,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.621Z",
-      "updatedAt": "2026-12-30T02:03:53.293Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:09.042Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "minion-minion": {
       "id": "minion-minion",
@@ -6874,15 +6874,15 @@
         "pets"
       ],
       "rating": "82%",
-      "currentRank": 260,
+      "currentRank": 258,
       "previousRank": 797,
       "rankChange": 510,
       "currentReviews": 34,
       "previousReviews": 34,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.613Z",
-      "updatedAt": "2026-12-30T02:43:03.422Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:45:53.726Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "habitat-habitat": {
       "id": "habitat-habitat",
@@ -6897,15 +6897,15 @@
         "home"
       ],
       "rating": "97%",
-      "currentRank": 179,
+      "currentRank": 178,
       "previousRank": 56,
       "rankChange": -744,
       "currentReviews": 64,
       "previousReviews": 64,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.589Z",
-      "updatedAt": "2026-12-30T02:28:22.671Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:33.407Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "woodstock-woodstock": {
       "id": "woodstock-woodstock",
@@ -6920,15 +6920,15 @@
         "electronics"
       ],
       "rating": "97%",
-      "currentRank": 100,
+      "currentRank": 104,
       "previousRank": 505,
       "rankChange": -2,
       "currentReviews": 63,
       "previousReviews": 63,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.569Z",
-      "updatedAt": "2026-12-30T02:09:42.823Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.225Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "ascent-ascent": {
       "id": "ascent-ascent",
@@ -6943,15 +6943,15 @@
         "electronics"
       ],
       "rating": "96%",
-      "currentRank": 189,
+      "currentRank": 138,
       "previousRank": 45,
       "rankChange": -3,
       "currentReviews": 80,
       "previousReviews": 80,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.563Z",
-      "updatedAt": "2026-12-30T02:09:43.290Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:50.689Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "canopy-canopy": {
       "id": "canopy-canopy",
@@ -6966,15 +6966,15 @@
         "food-and-drink"
       ],
       "rating": "95%",
-      "currentRank": 63,
+      "currentRank": 59,
       "previousRank": 504,
       "rankChange": 455,
       "currentReviews": 172,
       "previousReviews": 172,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.543Z",
-      "updatedAt": "2026-12-30T02:17:59.402Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:46.944Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "taiga-taiga": {
       "id": "taiga-taiga",
@@ -6989,15 +6989,15 @@
         "bags"
       ],
       "rating": "100%",
-      "currentRank": 40,
+      "currentRank": 39,
       "previousRank": 498,
       "rankChange": 218,
       "currentReviews": 55,
       "previousReviews": 55,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.527Z",
-      "updatedAt": "2026-12-30T01:38:22.326Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:41:08.965Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "warehouse-warehouse": {
       "id": "warehouse-warehouse",
@@ -7012,15 +7012,15 @@
         "electronics"
       ],
       "rating": "84%",
-      "currentRank": 39,
+      "currentRank": 35,
       "previousRank": 491,
       "rankChange": 220,
       "currentReviews": 326,
       "previousReviews": 326,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.423Z",
-      "updatedAt": "2026-12-30T02:09:40.864Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:48.991Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "blum-blum": {
       "id": "blum-blum",
@@ -7042,8 +7042,8 @@
       "previousReviews": 277,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.407Z",
-      "updatedAt": "2026-12-30T02:03:33.948Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:54.558Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "concept-concept": {
       "id": "concept-concept",
@@ -7058,15 +7058,15 @@
         "electronics"
       ],
       "rating": "99%",
-      "currentRank": 10,
+      "currentRank": 5,
       "previousRank": 26,
       "rankChange": -236,
       "currentReviews": 680,
       "previousReviews": 680,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.380Z",
-      "updatedAt": "2026-12-30T02:09:39.631Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:47.429Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "stiletto-stiletto": {
       "id": "stiletto-stiletto",
@@ -7081,15 +7081,15 @@
         "clothing"
       ],
       "rating": "92%",
-      "currentRank": 22,
+      "currentRank": 19,
       "previousRank": 482,
       "rankChange": -283,
       "currentReviews": 157,
-      "previousReviews": 156,
-      "reviewsChange": 1,
+      "previousReviews": 157,
+      "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.368Z",
-      "updatedAt": "2026-12-30T02:03:32.215Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:52.766Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "enterprise-enterprise": {
       "id": "enterprise-enterprise",
@@ -7104,15 +7104,15 @@
         "electronics"
       ],
       "rating": "90%",
-      "currentRank": 9,
+      "currentRank": 8,
       "previousRank": 260,
       "rankChange": 7,
       "currentReviews": 113,
       "previousReviews": 113,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.347Z",
-      "updatedAt": "2026-12-30T02:09:39.794Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:47.753Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pipeline-pipeline": {
       "id": "pipeline-pipeline",
@@ -7127,15 +7127,15 @@
         "clothing"
       ],
       "rating": "97%",
-      "currentRank": 37,
+      "currentRank": 34,
       "previousRank": 20,
       "rankChange": -652,
       "currentReviews": 209,
       "previousReviews": 209,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.342Z",
-      "updatedAt": "2026-12-30T02:03:32.999Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:05:53.566Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "hyper-hyper": {
       "id": "hyper-hyper",
@@ -7150,15 +7150,15 @@
         "home"
       ],
       "rating": "99%",
-      "currentRank": 11,
+      "currentRank": 6,
       "previousRank": 477,
       "rankChange": -193,
       "currentReviews": 540,
       "previousReviews": 540,
       "reviewsChange": 0,
       "createdAt": "2025-07-18T03:53:16.324Z",
-      "updatedAt": "2026-12-30T02:28:19.718Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:30:32.272Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "megastore-megastore": {
       "id": "megastore-megastore",
@@ -7173,15 +7173,15 @@
         "clothing"
       ],
       "rating": "67%",
-      "currentRank": 1394,
+      "currentRank": 1312,
       "previousRank": 745,
       "rankChange": 134,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2025-06-18T07:44:35.761Z",
-      "updatedAt": "2026-12-30T02:04:27.794Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:37.012Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "genie-genie": {
       "id": "genie-genie",
@@ -7196,15 +7196,15 @@
         "kids"
       ],
       "rating": "100%",
-      "currentRank": 741,
+      "currentRank": 748,
       "previousRank": 210,
       "rankChange": -1,
       "currentReviews": 3,
-      "previousReviews": 2,
-      "reviewsChange": 1,
+      "previousReviews": 3,
+      "reviewsChange": 0,
       "createdAt": "2025-06-17T07:44:35.882Z",
-      "updatedAt": "2026-12-30T02:38:57.742Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:41:37.226Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "maya-maya": {
       "id": "maya-maya",
@@ -7219,15 +7219,15 @@
         "clothing"
       ],
       "rating": "75%",
-      "currentRank": 849,
+      "currentRank": 928,
       "previousRank": 451,
       "rankChange": 2,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-06-04T07:44:35.901Z",
-      "updatedAt": "2026-12-30T02:04:10.545Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:24.828Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "carbon-carbon": {
       "id": "carbon-carbon",
@@ -7242,15 +7242,15 @@
         "clothing"
       ],
       "rating": "90%",
-      "currentRank": 262,
+      "currentRank": 332,
       "previousRank": 160,
       "rankChange": 1,
       "currentReviews": 10,
       "previousReviews": 10,
       "reviewsChange": 0,
       "createdAt": "2025-05-15T07:44:35.725Z",
-      "updatedAt": "2026-12-30T02:03:50.786Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:04.822Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "loka-loka": {
       "id": "loka-loka",
@@ -7265,15 +7265,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 743,
+      "currentRank": 755,
       "previousRank": 429,
       "rankChange": 0,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2025-05-13T07:44:36.489Z",
-      "updatedAt": "2026-12-30T02:18:06.213Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:54.621Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "noblesse-noblesse": {
       "id": "noblesse-noblesse",
@@ -7288,15 +7288,15 @@
         "food-and-drink"
       ],
       "rating": "100%",
-      "currentRank": 932,
+      "currentRank": 1036,
       "previousRank": 240,
       "rankChange": 238,
       "currentReviews": 8,
       "previousReviews": 8,
       "reviewsChange": 0,
       "createdAt": "2025-04-11T07:44:36.498Z",
-      "updatedAt": "2026-12-30T02:18:09.405Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:58.823Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "expression-innovate": {
       "id": "expression-innovate",
@@ -22719,15 +22719,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 791,
+      "currentRank": 794,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-10-08T00:47:33.309Z",
-      "updatedAt": "2026-12-30T02:36:11.557Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:48.502Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "vetro-arrok": {
       "id": "vetro-arrok",
@@ -24720,15 +24720,15 @@
         "entertainment"
       ],
       "rating": null,
-      "currentRank": 752,
+      "currentRank": 743,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-09T00:47:50.250Z",
-      "updatedAt": "2026-12-29T02:13:12.721Z",
-      "fetchedAt": "2026-12-29T03:42:47.723Z"
+      "updatedAt": "2026-12-31T02:13:11.098Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "elegance-brave": {
       "id": "elegance-brave",
@@ -30010,15 +30010,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 735,
+      "currentRank": 739,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 3,
       "previousReviews": 3,
       "reviewsChange": 0,
       "createdAt": "2026-10-15T00:48:08.383Z",
-      "updatedAt": "2026-12-30T02:09:50.722Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:55.468Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "adam-adam": {
       "id": "adam-adam",
@@ -30033,15 +30033,15 @@
         "entertainment"
       ],
       "rating": null,
-      "currentRank": 757,
+      "currentRank": 759,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-15T00:48:06.560Z",
-      "updatedAt": "2026-12-30T02:11:08.908Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:13:11.252Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "adam-leon": {
       "id": "adam-leon",
@@ -30309,15 +30309,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 747,
+      "currentRank": 751,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-20T00:48:48.076Z",
-      "updatedAt": "2026-12-30T02:04:04.672Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:18.746Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "metropolitan-metropolitan": {
       "id": "metropolitan-metropolitan",
@@ -30332,15 +30332,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 727,
+      "currentRank": 732,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-20T00:48:46.254Z",
-      "updatedAt": "2026-12-30T02:04:02.489Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:17.330Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "attitude-attitude": {
       "id": "attitude-attitude",
@@ -30355,15 +30355,15 @@
         "sports"
       ],
       "rating": null,
-      "currentRank": 725,
+      "currentRank": 730,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-20T00:48:42.866Z",
-      "updatedAt": "2026-12-30T02:51:33.144Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:37.628Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "metropolitan-obsession": {
       "id": "metropolitan-obsession",
@@ -30700,15 +30700,15 @@
         "shoes"
       ],
       "rating": null,
-      "currentRank": 807,
+      "currentRank": 806,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-22T00:49:01.917Z",
-      "updatedAt": "2026-12-30T02:46:45.520Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:49:45.367Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "triumph-toyli": {
       "id": "triumph-toyli",
@@ -30815,15 +30815,15 @@
         "food-and-drink"
       ],
       "rating": null,
-      "currentRank": 788,
+      "currentRank": 790,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-27T00:47:05.946Z",
-      "updatedAt": "2026-12-30T02:18:06.672Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:54.988Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "gumdrop-poppy": {
       "id": "gumdrop-poppy",
@@ -30907,15 +30907,15 @@
         "garden"
       ],
       "rating": null,
-      "currentRank": 800,
+      "currentRank": 799,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-10-30T00:48:42.708Z",
-      "updatedAt": "2026-12-30T02:20:04.500Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:21:59.682Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "olympus-dahlia": {
       "id": "olympus-dahlia",
@@ -31160,15 +31160,15 @@
         "pets"
       ],
       "rating": "100%",
-      "currentRank": 797,
+      "currentRank": 800,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-11-07T00:48:50.595Z",
-      "updatedAt": "2026-12-30T02:43:07.352Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:45:56.819Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "rare-rare": {
       "id": "rare-rare",
@@ -31183,15 +31183,15 @@
         "jewelry-and-accessories"
       ],
       "rating": "100%",
-      "currentRank": 748,
+      "currentRank": 750,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 2,
       "previousReviews": 2,
       "reviewsChange": 0,
       "createdAt": "2026-11-07T00:48:47.056Z",
-      "updatedAt": "2026-12-30T02:36:10.761Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:38:47.720Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "rare-touch": {
       "id": "rare-touch",
@@ -31374,15 +31374,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 734,
+      "currentRank": 741,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-11-11T00:48:19.302Z",
-      "updatedAt": "2026-12-30T02:04:03.534Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:06:17.804Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "omega-extract": {
       "id": "omega-extract",
@@ -31519,15 +31519,15 @@
         "sports"
       ],
       "rating": "100%",
-      "currentRank": 731,
+      "currentRank": 738,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-11-18T00:54:34.013Z",
-      "updatedAt": "2026-12-30T02:51:33.298Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:54:37.789Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "coco-loco": {
       "id": "coco-loco",
@@ -31611,15 +31611,15 @@
         "electronics"
       ],
       "rating": "100%",
-      "currentRank": 733,
+      "currentRank": 747,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 1,
       "previousReviews": 1,
       "reviewsChange": 0,
       "createdAt": "2026-11-24T01:15:20.099Z",
-      "updatedAt": "2026-12-30T02:09:50.519Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:11:55.622Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "multiply-myriad": {
       "id": "multiply-myriad",
@@ -31726,15 +31726,15 @@
         "wellness"
       ],
       "rating": null,
-      "currentRank": 751,
+      "currentRank": 756,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-11-25T01:17:35.686Z",
-      "updatedAt": "2026-12-30T02:56:42.316Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:53.332Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "crush-crush": {
       "id": "crush-crush",
@@ -31749,15 +31749,15 @@
         "beauty"
       ],
       "rating": null,
-      "currentRank": 792,
+      "currentRank": 793,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-11-25T01:17:33.214Z",
-      "updatedAt": "2026-12-30T01:47:33.777Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:18.430Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "blaze-blaze": {
       "id": "blaze-blaze",
@@ -31772,15 +31772,15 @@
         "food-and-drink"
       ],
       "rating": null,
-      "currentRank": 724,
+      "currentRank": 733,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-11-25T01:17:23.339Z",
-      "updatedAt": "2026-12-30T02:18:06.056Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:19:54.467Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "blaze-midday": {
       "id": "blaze-midday",
@@ -32002,15 +32002,15 @@
         "beauty"
       ],
       "rating": null,
-      "currentRank": 1045,
+      "currentRank": 1046,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-12-03T01:20:31.557Z",
-      "updatedAt": "2026-12-30T01:47:40.516Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:23.464Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "concept-extreme": {
       "id": "concept-extreme",
@@ -32071,15 +32071,15 @@
         "wellness"
       ],
       "rating": null,
-      "currentRank": 732,
+      "currentRank": 736,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-12-08T01:15:04.151Z",
-      "updatedAt": "2026-12-30T02:56:42.157Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:59:53.179Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pops-pops": {
       "id": "pops-pops",
@@ -32094,15 +32094,15 @@
         "food-and-drink"
       ],
       "rating": null,
-      "currentRank": 1334,
+      "currentRank": 1346,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-12-08T01:14:50.725Z",
-      "updatedAt": "2026-12-30T02:18:16.346Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T02:20:06.877Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "pops-lueur": {
       "id": "pops-lueur",
@@ -32278,15 +32278,15 @@
         "beauty"
       ],
       "rating": null,
-      "currentRank": 12,
+      "currentRank": 22,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-12-15T01:13:44.860Z",
-      "updatedAt": "2026-12-30T01:47:16.003Z",
-      "fetchedAt": "2026-12-30T03:33:28.245Z"
+      "updatedAt": "2026-12-31T01:50:06.283Z",
+      "fetchedAt": "2026-12-31T03:33:13.197Z"
     },
     "lotio-timbre": {
       "id": "lotio-timbre",
@@ -32347,15 +32347,15 @@
         "clothing"
       ],
       "rating": null,
-      "currentRank": 4,
+      "currentRank": 9,
       "previousRank": null,
       "rankChange": null,
       "currentReviews": 0,
       "previousReviews": 0,
       "reviewsChange": 0,
       "createdAt": "2026-12-16T01:12:00.400Z",
-      "updatedAt": "2026-12-30T02:03:31.400Z",
-      "fetchedAt": "2026-12-30T03:33:28.244Z"
+      "updatedAt": "2026-12-31T02:05:52.433Z",
+      "fetchedAt": "2026-12-31T03:33:13.196Z"
     },
     "july-orvella": {
       "id": "july-orvella",
